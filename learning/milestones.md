@@ -174,17 +174,17 @@ Dependencies name earlier milestones needed for the understanding target, rather
 
 - **Central question:** Why are the sectors needed by the limiting proof typical for the actual iid source?
 - **Understanding target:** Connect convergence of normalized Young shapes to the ordered source spectrum with diverging adjacent row gaps, using the fixed strict population gap.
-- **Dependencies and story role:** M04, M09 and M16. Return from an individual sector to the physical ensemble distribution.
+- **Dependencies and story role:** M04, M09 and M16. Return from an individual sector to the physical ensemble distribution. In the tied qutrit extension, distinguish the remaining order-$`n`$ gap from the order-$`\sqrt n`$ gap.
 - **Conceptual connection:** Statistical concentration identifies where the energetic sector limit applies with probability tending to one.
-- **Source pointers:** W7 for permutation algebra; supplementary Keyl–Werner Eqs. (10) and (17) in the [source locators](../science/theorem_source_locators.md#schur-probabilities-and-concentration); project [Schur concentration](../science/fluctuation_limit.md#concentration-of-the-schur-distribution).
+- **Source pointers:** W7 for permutation algebra; supplementary Keyl–Werner Eqs. (10) and (17) in the [source locators](../science/theorem_source_locators.md#schur-probabilities-and-concentration); project [Schur concentration](../science/fluctuation_limit.md#concentration-of-the-schur-distribution) and [tied-source Schur law](../science/tied_qutrit_feedback.md#averaging-over-the-schur-law).
 
 ### M22 — The many-copy finite-work law
 
 - **Central question:** How do typical-sector convergence and a uniform bound establish the ensemble theorem?
 - **Understanding target:** Explain the split into deep and rare sectors, and why a rare sector cannot hide a macroscopic work contribution under the uniform bound.
 - **Dependencies and story role:** M13, M17 and M20–M21. Combine the proof's local parts into the global limit.
-- **Conceptual connection:** Convergence of optimized sector work becomes convergence of the actual allowed ensemble work; dividing by copy number gives vanishing work density.
-- **Source pointers:** W1–2 for expectations; [averaging the optimized work](../science/fluctuation_limit.md#averaging-the-optimized-work); [main theorem](../science/model_and_main_theorem.md#theorem-finite-collective-activation-work).
+- **Conceptual connection:** Convergence of optimized sector work becomes convergence of the actual allowed ensemble work; dividing by copy number gives vanishing work density. For the tied qutrit, distinguish the leading zero-message work from the smaller incremental value of one bit.
+- **Source pointers:** W1–2 for expectations; [averaging the optimized work](../science/fluctuation_limit.md#averaging-the-optimized-work); [main theorem](../science/model_and_main_theorem.md#theorem-finite-collective-activation-work) and [tied-qutrit sorting](../science/tied_qutrit_feedback.md#residual-energy-in-a-typical-tied-sector).
 
 ### M23 — Positive work precisely off the Gibbs family
 

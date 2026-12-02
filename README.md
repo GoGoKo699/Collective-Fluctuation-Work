@@ -63,6 +63,10 @@ An explicit swap of two fluctuation modes extracts $`33/14`$ in the limit. Equiv
 
 Markers are exact finite-size optimizations; connecting lines guide the eye. The horizontal line is the independently certified oscillator-work limit. The [qutrit account](science/qutrit_example.md) gives the construction, exact arithmetic and energy-tail error bound.
 
+## Tied qutrits and one bit of feedback
+
+For $`H=\mathrm{diag}(0,1,2)`$ and $`p=(0.60,0.20,0.20)`$, the [tied-qutrit extension](science/tied_qutrit_feedback.md) gives zero-message work of order $`\sqrt n`$. One global bit from the purifier adds $`0.552179594775\ldots\,n^{1/6}+o(n^{1/6})`$ in work after isolated reset at fixed temperature. The bit selects between two permutation-commuting unitaries. [Quantum-Feedback-Work](https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/main/science/permutation_symmetric_qutrits.md) gives the exact finite-copy protocol and the bounded comparison for $`p=(0.60,0.26,0.14)`$.
+
 ## Approximate permutation symmetry
 
 Allow the joint unitary to lie within operator-norm distance $`a`$ of some permutation-invariant unitary. The [sharp tolerance law](science/approximate_permutation_symmetry.md) gives the optimum
@@ -91,7 +95,7 @@ The [verification account](verification/README.md) explains the exact finite-siz
 
 ## Operational scope
 
-Work means the mean energy decrease in a closed cyclic unitary process on one fixed ensemble. The symmetry constraint and its tolerance bound each applied unitary. Baths, discarded ancillary entropy sinks, reset measurement records, and changing the control partition alter the task. The fixed strict population gaps and abstract global controls are part of the work laws. Translating a physical control error or a gate budget into a bound on the whole unitary requires an implementation-specific estimate.
+Work means the mean energy decrease in a closed cyclic unitary process on one fixed ensemble. The symmetry constraint and its tolerance bound each applied unitary. Baths, discarded ancillary entropy sinks, reset measurement records, and changing the control partition alter the task. The main zero-message theorem and the tolerance law assume fixed strict population gaps. The tied-qutrit extension states its own population and reset assumptions. Translating a physical control error or a gate budget into a bound on the whole unitary requires an implementation-specific estimate.
 
 ## Purpose and contact
 

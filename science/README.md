@@ -2,7 +2,7 @@
 
 A passive source stores energy that a single cyclic unitary cannot extract. For a non-Gibbs source, unrestricted control across many copies can activate an extensive work supply. This project determines the work accessible under exact permutation symmetry and at a prescribed distance from symmetric joint controls.
 
-The restriction conserves the Schur-sector label. Within a typical sector, the source lies only a finite energy above its lowest state. Its remaining spectrum approaches a fixed collection of geometric oscillator modes. The central theorem identifies the full optimized work of those fluctuations, including the optimization and the unbounded-energy tails.
+The restriction conserves the Schur-sector label. For a fixed strictly ordered spectrum, within a typical sector, the source lies only a finite energy above its lowest state. Its remaining spectrum approaches a fixed collection of geometric oscillator modes. The central theorem identifies the full optimized work of those fluctuations, including the optimization and the unbounded-energy tails.
 
 ## Proof route
 
@@ -16,6 +16,7 @@ The restriction conserves the Schur-sector label. Within a typical sector, the s
 | How much extra work can a small control asymmetry unlock? | [Approximate permutation symmetry](approximate_permutation_symmetry.md) |
 | What can symmetry-compatible reversible classical operations extract? | [Classical comparison](classical_comparison.md) |
 | What does the theorem predict for an explicit three-level source? | [Qutrit example and certified calculations](qutrit_example.md) |
+| What changes when the two smaller populations coincide and the purifier sends one bit? | [Tied-qutrit residual work](tied_qutrit_feedback.md) and [exact feedback optimization](https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/main/science/permutation_symmetric_qutrits.md) |
 
 ## Attribution and verification
 
