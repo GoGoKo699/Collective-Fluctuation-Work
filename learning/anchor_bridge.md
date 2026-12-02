@@ -72,10 +72,16 @@ T_L=\mathrm{Tr}\!\left(\tau_\infty K_\infty
 
 The [cutoff proof](../science/passive_rearrangement.md) uses unnormalized retained populations. An arbitrary occupation box or small omitted probability does not give this certificate. The [limit proof](../science/fluctuation_limit.md) bounds both sides of the optimized work and then averages over the Schur distribution.
 
+## Bridge 4: how small control asymmetry changes the optimum
+
+In W7, average operator conjugation over the copy permutations to project a joint control into the invariant algebra. For invariant input and energy observables, the two cross terms in the work objective vanish. The squared orthogonal component accounts for the part of the energy change accessible through symmetry breaking. In the [tolerance proof](../science/approximate_permutation_symmetry.md), the polar decomposition keeps the comparison with an allowed collective unitary in each block, while the rank version of majorization in W4 bounds how much weight can move into a low-energy subspace.
+
+Use the [qutrit calculation](../science/qutrit_example.md#symmetry-tolerance-in-the-same-qutrit-model) to trace the difference between finite collective work and the energy density unlocked by a small departure from symmetry. For the optional W3 interpretation, distinguish a unitary channel by its action on one system of a purification. The possible overlaps are the convex hull of the relative unitary eigenvalues. A spectral arc then converts the operator-norm budget into a half-diamond budget.
+
 ## What the full route explains
 
 The result concerns a fixed strictly passive, full-rank source and a nondegenerate Hamiltonian as the number of copies grows. Total work stays uniformly bounded and converges to the fluctuation ergotropy; the limit is positive precisely off the Gibbs family. The [consequences](../science/consequences.md) distinguish this finite activation premium from single-copy work, and show why a sublinear number of fixed control classes cannot unlock extensive passive-state work.
 
-The [30 milestones](milestones.md) connect those claims to their proofs, the certified example and the [restricted reversible classical comparison](../science/classical_comparison.md). The route retains exact unitary symmetry, a closed fixed ensemble and abstract control access. Efficient implementation, finite power, changing partitions and imperfect symmetry require separate analysis.
+The [30 milestones](milestones.md) connect those claims to the certified example, the [restricted reversible classical comparison](../science/classical_comparison.md), and the new work available within a prescribed distance of the collective controls. The same closed ensemble and abstract control access apply throughout. Efficient implementation, finite power and changing partitions require their own resources.
 
 [Learning overview](README.md) · [Milestone map](milestones.md) · [Science overview](../science/README.md)

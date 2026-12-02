@@ -17,6 +17,8 @@ S(\gamma_{\bar\beta})=S(\rho).
 
 Here $`W_n^{\mathrm{all}}`$ optimizes over all joint unitaries, and $`\bar\beta>0`$ is determined by the entropy of the strictly passive full-rank source. A non-Gibbs source has a positive rate because the Gibbs state minimizes energy at that entropy. This gives the extensive-work comparison in the README. The present result concerns the smaller control group whose every element commutes with all copy permutations.
 
+The [approximate-symmetry extension](../science/approximate_permutation_symmetry.md) uses the same equal-entropy Gibbs energy as the unrestricted endpoint. The typical-subspace pairing idea is inherited. The new step determines how much of that extensive gain is accessible near the symmetric group. The converse separates the symmetric work by twirling and bounds the energy of the remaining component by its small weight and the rank of low-energy subspaces. The construction pairs high-floor fuel states with low-energy states after the optimal symmetric unitary, then uses a single partial swap to tune its amplitude.
+
 ## Closest external results
 
 | Primary source | Established ingredient | Relation to the present result |
@@ -75,7 +77,9 @@ An auxiliary carrying a nontrivial permutation representation can exchange repre
 
 The theorem assumes fixed full rank, fixed strictly separated populations, a fixed finite local dimension, and a fixed nondegenerate energy spectrum. Equal or shrinking population gaps define a different asymptotic regime. A source prepared entirely in the fully symmetric subspace is also a different input resource.
 
-Cyclic work means the mean decrease of system energy. Abstract access to every commuting unitary does not specify implementation time, interaction order, bandwidth, circuit complexity, or work-storage fluctuations. Arbitrarily weak inhomogeneous controls may change the accessible algebra over long times, so exact symmetry alone gives no finite-time robustness statement.
+Cyclic work means the mean decrease of system energy. Abstract access to every commuting unitary does not specify implementation time, interaction order, bandwidth, circuit complexity, or work-storage fluctuations. The [tolerance law](../science/approximate_permutation_symmetry.md) quantifies the distance of the final joint control from the symmetric group. The duration needed to realize that unitary with weak inhomogeneous controls depends on the dynamics of the control device.
+
+Garcez, Damas, de Almeida and de Moraes Neto study [symmetry-breaking local channels in a Dicke Otto engine, §VI.6](https://arxiv.org/abs/2609.30132). Their Eq. (90) quantifies instantaneous leakage under local dissipative jumps from a particular symmetric spin sector. The present leakage bound concerns a closed unitary on full-rank iid fuel across many sectors and controls the optimal mean work over a norm ball. Boeyens, Yadin and Nimmrichter supply sectorwise ergotropy optimization for a bath-prepared steady state in the exactly symmetric class. The control-tolerance law retains fixed iid fuel and permits coherent transitions between sectors.
 
 For a fixed partition into $`b`$ addressing classes, the product symmetry preserves a tuple of Schur labels and gives $`W\le bC`$. A sublinear number of permanently distinct classes cannot yield extensive work. Repartitioning during a protocol or changing which particles are addressed changes the control algebra. The [control-class result](../science/consequences.md) is a scaling statement, not a sharp work formula for every partition.
 

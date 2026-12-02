@@ -24,6 +24,18 @@
       "index": 25,
       "source_sha256": "312cc2b78d9b4d274a0a443baeff49fa57894c968d5895e2b8e9ab43862d6797",
       "required_text": ["0.09", "0.0625", "33", "400", "="]
+    },
+    {
+      "path": "science/approximate_permutation_symmetry.md",
+      "index": 18,
+      "source_sha256": "6c8b67acb22aad5e7144a51045a3249ab5c90cc4261f7b4108e36c915124d82b",
+      "required_text": ["W", "f", "Δ", "a", "+", "="]
+    },
+    {
+      "path": "science/approximate_permutation_symmetry.md",
+      "index": 24,
+      "source_sha256": "60ceb8bbff630e006c4e228ddd91794aa28c33e79ee5794194a32445b6cbb2b5",
+      "required_text": ["lim", "W", "∞", "c", "Δ", "+", "="]
     }
   ]
 }

@@ -10,7 +10,7 @@ The control set includes arbitrary entangling unitaries that commute with every 
 | All permutation-invariant unitaries | A positive finite limit |
 | Unrestricted joint unitaries | Proportional to the number of copies |
 
-The unrestricted activation benchmark is [established prior work](references/RELATED_WORK.md#unrestricted-work-activation). The finite collective-work law is the contribution developed here.
+The unrestricted activation benchmark is [established prior work](references/RELATED_WORK.md#unrestricted-work-activation). The collective work law and its dependence on deviations from symmetry are the results developed here.
 
 ## Principal result
 
@@ -63,6 +63,17 @@ An explicit swap of two fluctuation modes extracts $`33/14`$ in the limit. Equiv
 
 Markers are exact finite-size optimizations; connecting lines guide the eye. The horizontal line is the independently certified oscillator-work limit. The [qutrit account](science/qutrit_example.md) gives the construction, exact arithmetic and energy-tail error bound.
 
+## Approximate permutation symmetry
+
+Allow the joint unitary to lie within operator-norm distance $`a`$ of some permutation-invariant unitary. The [sharp tolerance law](science/approximate_permutation_symmetry.md) gives the optimum
+
+```math
+W_n(a)=W_n^{\mathrm{sym}}+n f(a)(\Delta e+o(1)),
+\qquad f(a)=a^2(1-a^2/4)\quad\text{for }0\le a\le\sqrt2.
+```
+
+Here $`f(a)=1`$ above $`\sqrt2`$ and $`\Delta e`$ is the energy difference per copy from the Gibbs state of equal entropy. The error is uniform in the tolerance. Twirling limits the probability available for cross-sector extraction. A single partial swap between high-energy fuel states and low-energy Gibbs-typical states reaches the coefficient. The distance needed for an order-one increase is of order $`n^{-1/2}`$. For the qutrit above, a distance of $`c/\sqrt n`$ gives limiting total work $`W_\infty+0.121139103193\,c^2`$, with the displayed coefficient rounded.
+
 ## Read and reproduce
 
 Start with the [science overview](science/README.md), then follow the theorem and proof pages above. [Related work](references/RELATED_WORK.md) distinguishes inherited representation-theoretic ingredients from the optimized work law. The [source locator table](science/theorem_source_locators.md) identifies the exact primary statements used by the proof. [The reading guide](llms.txt) maps questions to their authoritative pages.
@@ -80,7 +91,7 @@ The [verification account](verification/README.md) explains the exact finite-siz
 
 ## Operational scope
 
-Work means the mean energy decrease in a closed cyclic unitary process on one fixed ensemble. The theorem uses exact commutation of each allowed unitary with every permutation. Covariance of an averaged noisy channel is a weaker condition. Baths, discarded ancillary entropy sinks, reset measurement records, or changing the control partition alter the task. Fixed strict population gaps are essential to the stated finite limit. Efficient compilation and finite-time tolerance to symmetry breaking are separate implementation questions.
+Work means the mean energy decrease in a closed cyclic unitary process on one fixed ensemble. The symmetry constraint and its tolerance bound each applied unitary. Baths, discarded ancillary entropy sinks, reset measurement records, and changing the control partition alter the task. The fixed strict population gaps and abstract global controls are part of the work laws. Translating a physical control error or a gate budget into a bound on the whole unitary requires an implementation-specific estimate.
 
 ## Purpose and contact
 

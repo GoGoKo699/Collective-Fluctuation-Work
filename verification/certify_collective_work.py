@@ -55,8 +55,8 @@ def fraction_record(value: Fraction, digits: int = 18) -> dict:
     }
 
 
-def dot_population_energy(groups, energy_counts):
-    """Minimum energy numerator for integer populations and integer energies.
+def passive_population_energy_groups(groups, energy_counts):
+    """Yield exact population-energy assignments and their multiplicities.
 
     groups contains (population_numerator, multiplicity), and every population
     shares a common denominator. energy_counts maps energy to multiplicity.
@@ -67,11 +67,10 @@ def dot_population_energy(groups, energy_counts):
     assert sum(count for _, count in groups) == sum(energy_counts.values())
     e_index = 0
     current_energy, capacity = energy_groups[0]
-    total = 0
     for population, count in groups:
         while count:
             take = min(count, capacity)
-            total += population * current_energy * take
+            yield population, current_energy, take
             count -= take
             capacity -= take
             if capacity == 0:
@@ -79,7 +78,12 @@ def dot_population_energy(groups, energy_counts):
                 if e_index < len(energy_groups):
                     current_energy, capacity = energy_groups[e_index]
     assert e_index == len(energy_groups)
-    return total
+
+
+def dot_population_energy(groups, energy_counts):
+    """Minimum energy numerator for integer populations and integer energies."""
+    return sum(population * energy * count for population, energy, count
+               in passive_population_energy_groups(groups, energy_counts))
 
 
 def root_energy_certificate(cutoff: int) -> dict:
