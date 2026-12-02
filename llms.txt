@@ -2,6 +2,8 @@
 
 This repository determines the maximum closed cyclic work from iid passive quantum fuel under all unitaries commuting with every copy permutation. For a fixed finite local dimension, strictly ordered full-rank source and nondegenerate local Hamiltonian, total collective activation work converges to the ergotropy of a fixed thermal root-mode state. The limit is positive precisely off the Gibbs family.
 
+The approximate-symmetry extension measures operator-norm distance a to the symmetric unitary group. At arbitrary tolerance the work is W_n^sym + n f(a)(Delta e + o(1)), uniformly in a, where f(a)=a^2(1-a^2/4) up to sqrt(2) and one thereafter. Delta e is the energy difference per copy to the equal-entropy Gibbs state. At a=c/sqrt(n), limiting work is W_infty+c^2 Delta e. The proof also relates the distance to half-diamond distance of the unitary channels. See science/approximate_permutation_symmetry.md.
+
 ## Scientific routes
 
 - Overview and result comparison: README.md and science/README.md.

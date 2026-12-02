@@ -117,6 +117,8 @@ def main() -> None:
         print("Reproducing the exact calculation in a temporary directory.", flush=True)
         subprocess.run(command, cwd=ROOT, check=True)
         compare_results(output / "certified_results.json")
+    subprocess.run([sys.executable, str(VERIFICATION / "check_approximate_permutation_symmetry.py")],
+                   cwd=ROOT, check=True)
     check_local_markdown_links()
     print(f"Verification passed in {time.perf_counter() - started:.2f} seconds.", flush=True)
 

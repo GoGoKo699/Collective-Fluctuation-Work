@@ -107,6 +107,6 @@ The constant is deliberately non-sharp. The argument does not replace it by $`\m
 
 The symmetry is an operator constraint on every allowed unitary. Covariance of an averaged noisy channel is weaker and does not imply this theorem. The theorem concerns one fixed ensemble and one fixed permutation action. Selecting separate batches, changing control classes over time, or adding inhomogeneous addressability changes the allowed control algebra.
 
-The result optimizes over an abstract unitary class. It does not assert efficient circuits, bounded interaction order, bounded drive strength, or robustness to symmetry-breaking perturbations. Strict population gaps and full rank are required; degenerate probabilities, vanishing probabilities, and gaps shrinking with $`n`$ are separate limits.
+The result optimizes over an abstract unitary class. The [approximate-symmetry work law](approximate_permutation_symmetry.md) treats a prescribed operator-norm distance from that class. Both statements concern fixed strict population gaps and full rank. Gate synthesis, interaction order and drive strength require their own resource model.
 
 The [consequences](consequences.md) give the exact arbitrary-state identity, the bound for a fixed partition into control classes, and a concrete qutrit extraction operation.

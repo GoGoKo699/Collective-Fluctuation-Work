@@ -242,12 +242,12 @@ Dependencies name earlier milestones needed for the understanding target, rather
 - **Conceptual connection:** Quantum superpositions inside orbits and reversible classical relabelings have different accessible transformations, without establishing a comparison against every thermodynamic classical device.
 - **Source pointers:** W7, §7.1.1–2 for permutation actions; [classical model and inherited mechanism](../science/classical_comparison.md#model-and-inherited-mechanism), [stabilizer argument](../science/classical_comparison.md#stabilizers-force-preservation-of-the-count-multiset) and [exponential bound](../science/classical_comparison.md#exponential-upper-bound).
 
-### M30 — The complete result and its boundaries
+### M30 — The crossover from approximate symmetry
 
-- **Central question:** What has the project established, and which changes would define a different task?
-- **Understanding target:** Connect zero independent work, a positive finite symmetric limit off Gibbs, and extensive unrestricted activation; explain the roles of fixed gaps, a fixed ensemble and partition, exact per-unitary symmetry, and abstract control access.
-- **Dependencies and story role:** M12–M29. Synthesize the proof, examples, attribution and operational consequence into the whole contribution.
-- **Conceptual connection:** The conserved sector structure determines which part of passive fuel can be converted into mean work. Finite-size agreement, efficient implementation and exhaustive novelty are separate claims.
-- **Source pointers:** W4, §4.3.2 and W7, §7.1.2; [main theorem and scope](../science/model_and_main_theorem.md), [physical consequences](../science/consequences.md), [related work](../references/RELATED_WORK.md), and [verification limits](../verification/README.md).
+- **Central question:** How much extra work becomes available when the joint unitary can depart slightly from exact permutation symmetry?
+- **Understanding target:** Derive the quadratic control-tolerance bound from twirling, identify the Gibbs energy through low-energy rank counting, and show how a partial swap matches it. Connect the inverse-square-root distance scale to the original finite collective limit.
+- **Dependencies and story role:** M08, M13–M15, M17, M22, M24, M26 and M28. Reuse the sector floor and the work benchmarks to extend the exact-symmetry law.
+- **Conceptual connection:** A small amplitude can move a quadratic fraction of probability through an extensive energy difference. The tolerance applies to the whole applied unitary, while the cost of implementing it depends on the control architecture.
+- **Source pointers:** W3, W4 §4.3 and W7 §7.1.2. See the [tolerance proof](../science/approximate_permutation_symmetry.md), the [source bridge](anchor_bridge.md#bridge-4-how-small-control-asymmetry-changes-the-optimum), and the [qutrit check](../science/qutrit_example.md#symmetry-tolerance-in-the-same-qutrit-model).
 
 [Learning overview](README.md) · [Source bridge](anchor_bridge.md) · [Science overview](../science/README.md)

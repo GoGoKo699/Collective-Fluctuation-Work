@@ -108,3 +108,13 @@ Markers show exact finite-copy optimizations. Straight segments guide the eye be
 | 60 | 2.523923873461 | 0.085145102519 | 7.195051588108 |
 
 Values are rounded displays of exact rational calculations. At $`n=60`$, collective work is still approximately $`0.370284`$ below its limit. The finite table supports the example; the analytical theorem establishes convergence. The classical comparison concerns reversible equivariant basis permutations, and its exponential upper bound need not be tight at these sizes. Unrestricted joint unitaries permit the established extensive activation of a passive non-Gibbs source.
+
+## Symmetry tolerance in the same qutrit model
+
+The entropy-matched Gibbs inverse temperature is approximately $`0.329924173113`$. Its mean energy is approximately $`0.878860896807`$, so the work-density coefficient in the [tolerance law](approximate_permutation_symmetry.md) is $`\Delta e\simeq0.121139103193`$. Consequently, an allowed distance of $`c/\sqrt n`$ gives the limiting work
+
+```math
+W_\infty+c^2\Delta e\simeq 2.894208160219+0.121139103193\,c^2.
+```
+
+The [partial-swap check](../verification/README.md#checks-for-the-symmetry-tolerance-law) forms the exact sectorwise passive assignment at finite copy number. It pairs a subset of high-floor states with lower-energy states and checks the extracted work against the exact unrestricted ceiling. This finite construction illustrates the same mechanism as the proof's typical-state swaps.

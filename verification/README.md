@@ -1,5 +1,7 @@
 # Exact numerical verification of collective fluctuation work
 
+The main command also runs the [checks for the symmetry-tolerance law](#checks-for-the-symmetry-tolerance-law).
+
 This directory verifies the qutrit example
 
 ```math
@@ -257,6 +259,14 @@ W_{\mathrm{swap}}=(4-1)\left(\frac32-\frac57\right)
 about 81.44% of the limiting optimum. This is an explicit benchmark; no claim of optimality within a restricted class of controls is needed.
 
 For a finite permutation, restrict all three root occupations to the cube $`0\le a,b,c\le M`$, swap $`a`$ and $`c`$ inside that invariant cube, and act as the identity outside it. The work values for $`M=1,3,8,20`$ are recorded exactly in the JSON and approach $`33/14`$. Alternatively, the complete energy-cutoff sorting at $`R=80`$ is an explicit finite permutation on 5,201 states, extracting $`2.892266544720081\ldots`$, over 99.9% of the certified limit. The theoretical embedding of finite root permutations in sufficiently deep Schur sectors provides asymptotic collective-unitary extraction. These examples establish attainability; they do not provide an efficient laboratory compilation of the required unitary.
+
+## Checks for the symmetry-tolerance law
+
+Run the [dedicated check](check_approximate_permutation_symmetry.py) from the repository root with `python3 verification/check_approximate_permutation_symmetry.py`. The main verification command runs it after reproducing the original exact results.
+
+- The direct three-qutrit calculation constructs all copy permutations and a Hermitian swap. For five radii it checks the norm distance to the symmetric reference, the twirled energy decomposition and the positive defect bound. It also checks the expected work as a function of the squared sine of the swap angle.
+- The exact finite-copy check retains both population and energy in each sector's passive rearrangement. It selects source states whose sector floors are at least $`0.97n`$ and targets with energies at most $`0.92n`$. It forms disjoint pairs inside these groups and uses the swaps that yield positive work. The cutoffs define a feasible finite example. At $`a=1/2`$, the partial swap gains exactly $`15/64`$ of the full swap's gain, added to the original collective optimum. For $`n=20,40,60`$, these exact gains before multiplying by $`15/64`$ are approximately $`0.002676218`$, $`0.141403400`$ and $`0.403631698`$. The unrestricted ceilings are independently available from exact product-type sorting.
+- A floating-point one-variable entropy match gives the qutrit's Gibbs inverse temperature $`0.329924173113`$ and work-density coefficient $`0.121139103193`$. The finite examples check attainability and the mechanism. The [uniform asymptotic law](../science/approximate_permutation_symmetry.md) follows from the proof rather than extrapolation of those gains.
 
 ## Figure caption
 
