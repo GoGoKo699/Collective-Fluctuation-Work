@@ -15,6 +15,7 @@ The approximate-symmetry extension measures operator-norm distance a to the symm
 - Restricted reversible classical benchmark: science/classical_comparison.md.
 - Explicit qutrit calculation and extraction operations: science/qutrit_example.md.
 - Closest results and inherited ingredients: references/RELATED_WORK.md and references/references.bib.
+- Tied passive qutrit at H=diag(0,1,2), zero-message work and the n^(1/6) incremental gain from one reset-paid bit: science/tied_qutrit_feedback.md. See the Quantum-Feedback-Work sister page linked there for the exact finite optimization.
 - Exact theorem-source locations: science/theorem_source_locators.md.
 - Reproduction commands and validation boundaries: verification/README.md.
 
