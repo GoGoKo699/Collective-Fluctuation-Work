@@ -1,0 +1,71 @@
+name: Hosted opening views (validation only)
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/reading-views.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  openings:
+    if: >-
+      github.repository == 'GoGoKo699/Collective-Fluctuation-Work' &&
+      !github.event.repository.private &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.base_ref == github.event.repository.default_branch &&
+      github.head_ref == 'merlin/validation-20261223-070521' &&
+      github.event.pull_request.changed_files == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      CAPTURE_REVISION: 'b0b54fe2ca73bf4e857dc74fde5fd1de37143658'
+    steps:
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Install pinned capture runtime on stock runner
+        run: |
+          npm install --prefix "$RUNNER_TEMP/math-runtime" playwright@1.56.1 mathjax-full@3.2.1
+          node "$RUNNER_TEMP/math-runtime/node_modules/playwright/cli.js" install chromium
+      - name: Capture the opening content before scrolling
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
+          mkdir "$RUNNER_TEMP/openings"
+          node <<'JS'
+          const { chromium } = require('playwright');
+          const { CAPTURE_REVISION, GITHUB_REPOSITORY, RUNNER_TEMP } = process.env;
+          (async () => {
+            const browser = await chromium.launch();
+            try {
+              for (const width of [760, 1440]) {
+                const context = await browser.newContext({viewport:{width,height:1200},colorScheme:'light'});
+                for (const path of ["learning/milestones.md","verification/README.md"]) {
+                  const page = await context.newPage();
+                  const url = 'https://github.com/'+GITHUB_REPOSITORY+'/blob/'+CAPTURE_REVISION+'/'+path;
+                  const response = await page.goto(url, {waitUntil:'load'});
+                  if (response.status()!==200 || page.url()!==url) throw Error(url);
+                  await page.locator('article.markdown-body').first().waitFor({state:'visible'});
+                  await page.evaluate(async () => { await document.fonts.ready; });
+                  await page.waitForTimeout(1500);
+                  const prefix = RUNNER_TEMP+'/openings/'+path.replace('/','-')+'-'+width;
+                  await page.screenshot({path:prefix+'-top.png'});
+                  await page.evaluate(() => window.scrollTo(0,190));
+                  await page.waitForTimeout(800);
+                  await page.screenshot({path:prefix+'-next.png'});
+                  console.log(url, width);
+                  await page.close();
+                }
+                await context.close();
+              }
+            } finally { await browser.close(); }
+          })().catch(e => { console.error(e); process.exitCode=1; });
+          JS
+      - name: Retain opening screenshots
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: opening-views-${{ env.CAPTURE_REVISION }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/openings
+          if-no-files-found: error
+          retention-days: 14
