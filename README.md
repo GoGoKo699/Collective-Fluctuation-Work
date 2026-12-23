@@ -2,9 +2,11 @@
 
 **How much work can a large passive ensemble provide when every control treats its copies identically?** For a fixed strictly passive, full-rank source, the maximum work under all permutation-invariant unitaries stays bounded as the ensemble grows. It converges to an explicit fluctuation-state ergotropy, which is positive precisely when the source is non-Gibbs.
 
+When two populations approach equality while the limiting spectrum stays full rank and nonuniform, the answer changes. Total work grows like the inverse of the smallest population gap until it reaches the square-root scale in the number of copies. The [closing-gap law](science/closing_population_gaps.md) shows that a closed collective unitary recovers asymptotically all the mean energy above the conserved sector floors.
+
 The control set includes arbitrary entangling unitaries that commute with every permutation. The result therefore concerns the symmetry of control access, even when arbitrary interaction strength, duration and order are allowed within that symmetry.
 
-| Controls on a fixed non-Gibbs passive source | Asymptotic total work |
+| Controls on a fixed strictly passive, full-rank non-Gibbs source | Asymptotic total work |
 |---|---|
 | Independent single-copy unitaries | Zero |
 | All permutation-invariant unitaries | A positive finite limit |
@@ -12,7 +14,7 @@ The control set includes arbitrary entangling unitaries that commute with every 
 
 The unrestricted activation benchmark is [established prior work](references/RELATED_WORK.md#unrestricted-work-activation). The collective work law and its dependence on deviations from symmetry are the results developed here.
 
-## Principal result
+## Fixed and strictly ordered populations
 
 Let $`H=\mathrm{diag}(E_1,\ldots,E_d)`$ with $`E_1\lt \cdots\lt E_d`$, and let $`\rho=\mathrm{diag}(p_1,\ldots,p_d)`$ with $`p_1>\cdots>p_d>0`$. The dimension, Hamiltonian and state remain fixed as $`n`$ grows. Define
 
@@ -63,6 +65,18 @@ An explicit swap of two fluctuation modes extracts $`33/14`$ in the limit. Equiv
 
 Markers are exact finite-size optimizations; connecting lines guide the eye. The horizontal line is the independently certified oscillator-work limit. The [qutrit account](science/qutrit_example.md) gives the construction, exact arithmetic and energy-tail error bound.
 
+## What changes when population gaps close?
+
+Keep the exact symmetry, a fixed local dimension and fixed nondegenerate energies. Each ensemble has $`n`$ iid copies with nonincreasing populations. Suppose the populations converge to a **nonuniform, full-rank** vector with at least one tied pair. For the smallest adjacent population gap $`\delta`$, the [work law](science/closing_population_gaps.md) is
+
+```math
+W_n^{\mathrm{sym}}=\Theta\!\left(\min\{\sqrt n,1/\delta\}\right).
+```
+
+At an exact tie read $`1/0=\infty`$. The symmetry fixes a Young shape $`\lambda`$ in each sector. Its lowest energy is $`\lambda\cdot E`$. A single unitary can place nearly all the population close enough to those floors that the optimal total work is asymptotic to $`np\cdot E-\mathbb E[\lambda\cdot E]`$. The proof counts available states even in sectors with short or equal rows. The nonuniformity condition matters because a maximally mixed state gives exactly zero work.
+
+When just one pair approaches a common population $`c`$, let $`\omega`$ be its energy separation. At an exact tie, the leading work is $`2\omega\sqrt{cn/\pi}`$. For $`\sqrt n\,\delta\to\infty`$ with $`\delta\to0`$, it is $`\omega c/\delta`$. The [crossover formula](science/closing_population_gaps.md#the-isolated-pair-crossover) connects these regimes.
+
 ## Tied qutrits and one bit of feedback
 
 For $`H=\mathrm{diag}(0,1,2)`$ and $`p=(0.60,0.20,0.20)`$, the [tied-qutrit extension](science/tied_qutrit_feedback.md) gives zero-message work of order $`\sqrt n`$. One global bit from the purifier adds $`0.552179594775\ldots\,n^{1/6}+o(n^{1/6})`$ in work after isolated reset at fixed temperature. The bit selects between two permutation-commuting unitaries. [Quantum-Feedback-Work](https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/main/science/permutation_symmetric_qutrits.md) gives the exact finite-copy protocol and the bounded comparison for $`p=(0.60,0.26,0.14)`$.
@@ -91,11 +105,11 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/run_all.py
 ```
 
-The [verification account](verification/README.md) explains the exact finite-size computations, directed numerical interval, independent low-dimensional projector checks, and their limits. The general theorem is established analytically; finite calculations do not replace its proof.
+The [verification account](verification/README.md) explains the exact finite-size computations, directed numerical interval, independent low-dimensional projector checks, and their limits. The [closing-gap checks](verification/README.md#closing-population-gaps) compare random words, tableau counts and the isolated-pair coefficient. The general work laws follow from the analytical proofs.
 
 ## Operational scope
 
-Work means the mean energy decrease in a closed cyclic unitary process on one fixed ensemble. The symmetry constraint and its tolerance bound each applied unitary. Baths, discarded ancillary entropy sinks, reset measurement records, and changing the control partition alter the task. The main zero-message theorem and the tolerance law assume fixed strict population gaps. The tied-qutrit extension states its own population and reset assumptions. Translating a physical control error or a gate budget into a bound on the whole unitary requires an implementation-specific estimate.
+Work means the mean energy decrease in a closed cyclic unitary process on one fixed ensemble. The symmetry constraint and its tolerance bound each applied unitary. Baths, discarded ancillary entropy sinks, reset measurement records, and changing the control partition alter the task. The finite oscillator limit and the tolerance law assume fixed strict population gaps. The closing-gap law retains exact symmetry and uses no messages. The tied-qutrit feedback extension states its own reset assumptions. Translating a physical control error or a gate budget into a bound on the whole unitary requires an implementation-specific estimate.
 
 ## Purpose and contact
 

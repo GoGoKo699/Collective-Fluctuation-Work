@@ -140,7 +140,7 @@ Dependencies name earlier milestones needed for the understanding target, rather
 
 ### M17 — A uniform bound on sector work
 
-- **Central question:** Why can no sector supply arbitrarily large excitation work as the ensemble grows?
+- **Central question:** For a fixed strictly ordered source, why is every sector bounded in excitation work?
 - **Understanding target:** Derive the role of the geometric normalization bound in uniformly dominating the sector excitation and its energy tail; distinguish the proved constant from a sharper unsupported one.
 - **Dependencies and story role:** M10–M11 and M15. Establish the finite-work ceiling before proving convergence.
 - **Conceptual connection:** Subtracting the sector floor isolates an energy budget that exact symmetric control can spend.
@@ -170,21 +170,21 @@ Dependencies name earlier milestones needed for the understanding target, rather
 - **Conceptual connection:** Exact spectra, finite-set stabilization and energy control allow optimization and the deep-sector limit to be compared without tracking optimal unitaries.
 - **Source pointers:** W3 and W4 as norm/ordering foundations; [deep-sector work convergence and uniformity](../science/fluctuation_limit.md#convergence-within-a-deep-sector).
 
-### M21 — Typical Young sectors become deep
+### M21 — Young shapes at separated and closing populations
 
-- **Central question:** Why are the sectors needed by the limiting proof typical for the actual iid source?
-- **Understanding target:** Connect convergence of normalized Young shapes to the ordered source spectrum with diverging adjacent row gaps, using the fixed strict population gap.
+- **Central question:** Which shape gaps grow linearly with the copy count, and what changes when populations meet?
+- **Understanding target:** Explain how separated populations make a sector deep. For a closing gap, express the initial excitation through row surpluses and relate the isolated-pair gain to the best suffix of the random word.
 - **Dependencies and story role:** M04, M09 and M16. Return from an individual sector to the physical ensemble distribution. In the tied qutrit extension, distinguish the remaining order-$`n`$ gap from the order-$`\sqrt n`$ gap.
-- **Conceptual connection:** Statistical concentration identifies where the energetic sector limit applies with probability tending to one.
-- **Source pointers:** W7 for permutation algebra; supplementary Keyl–Werner Eqs. (10) and (17) in the [source locators](../science/theorem_source_locators.md#schur-probabilities-and-concentration); project [Schur concentration](../science/fluctuation_limit.md#concentration-of-the-schur-distribution) and [tied-source Schur law](../science/tied_qutrit_feedback.md#averaging-over-the-schur-law).
+- **Conceptual connection:** For separated populations, concentration makes finite occupations available. At a tie, the walk maximum captures the leading scale that normalized row lengths miss.
+- **Source pointers:** W7 for permutation algebra; supplementary Keyl–Werner Eqs. (10) and (17) in the [source locators](../science/theorem_source_locators.md#schur-probabilities-and-concentration); project [Schur concentration](../science/fluctuation_limit.md#concentration-of-the-schur-distribution) and [tied-source Schur law](../science/tied_qutrit_feedback.md#averaging-over-the-schur-law). See [row surpluses](../science/closing_population_gaps.md#counting-the-initial-excitation) and [isolated pairs](../science/closing_population_gaps.md#the-isolated-pair-crossover).
 
-### M22 — The many-copy finite-work law
+### M22 — From sector bounds to total work
 
-- **Central question:** How do typical-sector convergence and a uniform bound establish the ensemble theorem?
-- **Understanding target:** Explain the split into deep and rare sectors, and why a rare sector cannot hide a macroscopic work contribution under the uniform bound.
+- **Central question:** When does the energy above the sector floors give the leading work?
+- **Understanding target:** For fixed separated populations, average the deep-sector limit with its uniform bound. For a nonuniform full-rank limit containing ties, compare the populated and low-energy tableau counts after clipping gaps and bound the energy left in rare inputs.
 - **Dependencies and story role:** M13, M17 and M20–M21. Combine the proof's local parts into the global limit.
-- **Conceptual connection:** Convergence of optimized sector work becomes convergence of the actual allowed ensemble work; dividing by copy number gives vanishing work density. For the tied qutrit, distinguish the leading zero-message work from the smaller incremental value of one bit.
-- **Source pointers:** W1–2 for expectations; [averaging the optimized work](../science/fluctuation_limit.md#averaging-the-optimized-work); [main theorem](../science/model_and_main_theorem.md#theorem-finite-collective-activation-work) and [tied-qutrit sorting](../science/tied_qutrit_feedback.md#residual-energy-in-a-typical-tied-sector).
+- **Conceptual connection:** The work density vanishes in both regimes. Explain why equal rows constrain both counts and why a uniform source defeats an inference from the sector floor alone. For the tied qutrit, distinguish the leading work from the incremental value of one bit.
+- **Source pointers:** W1–2 for expectations; [averaging the optimized work](../science/fluctuation_limit.md#averaging-the-optimized-work); [main theorem](../science/model_and_main_theorem.md#theorem-finite-collective-activation-work) and [tied-qutrit sorting](../science/tied_qutrit_feedback.md#residual-energy-in-a-typical-tied-sector). See the [clipping argument](../science/closing_population_gaps.md#fitting-the-populated-spectrum-near-the-floor) and [worked count](anchor_bridge.md#keeping-exact-symmetry-while-the-source-changes).
 
 ### M23 — Positive work precisely off the Gibbs family
 
@@ -228,7 +228,7 @@ Dependencies name earlier milestones needed for the understanding target, rather
 
 ### M28 — Control classes and extensive work
 
-- **Central question:** How much fixed addressability is needed to escape the finite-work ceiling?
+- **Central question:** For a fixed strictly ordered source, how much addressability is needed for extensive work?
 - **Understanding target:** Explain the bound proportional to the number of fixed control classes, including controls entangling classes, and the necessary linear class count for extensive passive-state work.
 - **Dependencies and story role:** M09, M17 and M22. Translate sector protection into a statement about control resources.
 - **Conceptual connection:** Preserving a tuple of Young labels keeps the excitation budget additive even when the available block unitary is entangling.

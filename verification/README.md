@@ -1,6 +1,6 @@
 # Exact numerical verification of collective fluctuation work
 
-The main command also runs the [checks for the symmetry-tolerance law](#checks-for-the-symmetry-tolerance-law).
+The main command also runs the [checks for the symmetry-tolerance law](#checks-for-the-symmetry-tolerance-law) and [closing population gaps](#closing-population-gaps).
 
 This directory verifies the qutrit example
 
@@ -68,6 +68,16 @@ The checked-in figure is SVG. Figure regeneration also creates PDF and PNG versi
 The recorded environment was Python **3.12.14**, NumPy **2.3.5**, and Matplotlib **3.10.8**, on Linux x86-64. Exact enumeration, sorting, tail control, and directed decimal conversion use Python integers and `fractions.Fraction`. NumPy is used only for small integer matrix checks at `n <= 4`; Matplotlib is used only for the figure. The saved run took about 1.14 seconds before plotting in the recorded environment; this is an observation, not a performance guarantee. Runtime and platform metadata can differ between reruns. No external input data, stochastic sampling, optimization solver, or SciPy dependency is required.
 
 The default copy numbers are `1 2 3 4 6 10 20 30 40 60`; the limiting-state energy cutoffs are 80 and 320. `--sizes` and `--root-cutoff` override these choices. The script requires its largest root-cutoff certificate to have width less than `1e-12`; an insufficiently large cutoff deliberately fails that assertion. Run without Python's `-O` flag so the mathematical consistency assertions remain enabled.
+
+## Closing population gaps
+
+Run `python3 verification/check_closing_gaps.py` from the repository root, or use the full suite. The [script](check_closing_gaps.py) uses only the Python standard library and tests the [closing-gap proof](../science/closing_population_gaps.md).
+
+- Interlacing patterns enumerate occupation vectors independently of the Weyl dimension formula. For dimensions three and four, largest row at most five and cutoffs one through three, 546 cases check both clipping inclusions. Four-letter shapes also test the deletion of entries between two clusters. At shape (8,8,1) and energies (0,1,2), 24 vectors lie through excitation eight. Clipping the two gaps at two embeds six vectors.
+- For all words in four small ensembles, row insertion and monotone subset paths must agree. Interlacing counts multiplied by the recording multiplicity reproduce the joint distribution of shape and letter counts. The two-copy example with populations (0.4,0.4,0.1,0.1) and energies (0,1,2,4) gives 3/100 in work, also obtained by direct sorting in the two swap eigenspaces. Uniform qutrits give positive initial excitation and zero work.
+- The reflection formula divided by $`\sqrt{2c}`$ agrees to absolute tolerance $`10^{-12}`$ with a numerical integral at $`a=0,0.1,1,3,10`$. The Gaussian maximum identity of Spitzer gives the alternative integral by integrating the mean positive part of the drifted process at time $`t`$ against $`dt/t`$. Substituting $`t=s^2`$ gives the smooth integrand $`2[\phi(as)-as\Phi(-as)]`$ on the unit interval. The test uses 4096 Simpson subintervals and also checks the tied-qutrit coefficient.
+
+These checks exercise finite identities and numerical evaluation. The uniform residual estimate and asymptotic crossover require the probability and counting arguments in the proof.
 
 ## Why the limiting interval is rigorous
 

@@ -10,6 +10,8 @@ The optimal reset-paid increment above $`W_{0,n}`$ obeys
 
 Its leading coefficient is $`0.552179594775\ldots`$. The zero-message work itself grows faster, with $`W_{0,n}/\sqrt n\to0.504626504404\ldots`$. For the strictly ordered comparison source $`p=(0.60,0.26,0.14)`$, the zero-message optimum and the incremental feedback gain both remain bounded. The exact finite-copy comparison for both sources and the strict-source limiting reset curve are in [Quantum-Feedback-Work](https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/main/science/permutation_symmetric_qutrits.md).
 
+The [general closing-gap formula](closing_population_gaps.md#the-isolated-pair-crossover) gives the same zero-message leading coefficient $`2/\sqrt{5\pi}`$ at this tie and determines how it changes when the populations separate. The calculation below resolves the smaller residual energy and hence the effect of one bit at the exact tie.
+
 ## Exact spectra and sorting
 
 For $`\lambda=(\lambda_1,\lambda_2,\lambda_3)\vdash n`$, define $`A=\lambda_1-\lambda_2`$ and $`g=\lambda_2-\lambda_3`$. Let $`(\mu_1,\mu_2;\nu)`$ be the lower rows of a Gelfand–Tsetlin pattern. Use coordinates $`a=\lambda_1-\mu_1`$, $`b=\lambda_2-\mu_2`$, and $`c=\mu_1-\nu`$. Interlacing gives

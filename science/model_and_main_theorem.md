@@ -109,4 +109,6 @@ The symmetry is an operator constraint on every allowed unitary. Covariance of a
 
 The result optimizes over an abstract unitary class. The [approximate-symmetry work law](approximate_permutation_symmetry.md) treats a prescribed operator-norm distance from that class. Both statements concern fixed strict population gaps and full rank. Gate synthesis, interaction order and drive strength require their own resource model.
 
+The [closing-gap theorem](closing_population_gaps.md) treats a separate regime with varying populations or exact ties, retaining a nonuniform full-rank limit. It uses the same finite sector spectra and estimates the energy remaining after sorting directly.
+
 The [consequences](consequences.md) give the exact arbitrary-state identity, the bound for a fixed partition into control classes, and a concrete qutrit extraction operation.
