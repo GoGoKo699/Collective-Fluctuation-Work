@@ -33,9 +33,15 @@ The [approximate-symmetry extension](../science/approximate_permutation_symmetry
 
 ### Preparation and spectrum assumptions
 
-The 2023 framework's high-temperature limit, Eqs. (69)–(72), gives a cold-bath energy reduction of order $`\sqrt n`$ from a maximally mixed preparation. Equal populations lie outside the present strict-spectrum hypothesis, and the fluctuation occupation diverges as population gaps close. Its Section VI also identifies representation-space degeneracy as a possible source of nonclassical thermodynamic effects.
+The 2023 framework's high-temperature limit, Eqs. (69)–(72), gives a cold-bath energy reduction of order $`\sqrt n`$ from a maximally mixed preparation. The same uniform preparation gives zero work under any closed unitary. Cooling to a sector floor can discard entropy into a bath. For the [closing-gap theorem](../science/closing_population_gaps.md), a nonuniform limiting spectrum gives enough low-energy states to retain the entire input spectrum while approaching those floors in mean relative to the initial excitation. Its Section VI also identifies representation-space degeneracy as a possible source of nonclassical thermodynamic effects.
 
-Boeyens, Yadin, and Nimmrichter study extraction after the collective two-bath evolution, published Eq. (15), with Schur-sector probabilities fixed by the initial preparation. Their passive-source example on p. 9 also has equal populations on the lasing transition. The present theorem keeps the initial iid state unchanged before cyclic extraction and assumes strictly ordered populations. Equation numbers here refer to the published 2025 article; its arXiv v1 numbers the bath evolution and full ergotropy as Eqs. (14) and (16).
+Boeyens, Yadin, and Nimmrichter study extraction after the collective two-bath evolution, published Eq. (15), with Schur-sector probabilities fixed by the initial preparation. Their passive-source example on p. 9 also has equal populations on the lasing transition. Both work laws here keep the initial iid state unchanged before cyclic extraction. The oscillator law uses strict gaps and the closing-gap law allows ties within a nonuniform full-rank limit. Equation numbers here refer to the published 2025 article; its arXiv v1 numbers the bath evolution and full ergotropy as Eqs. (14) and (16).
+
+### Random words and nearly equal populations
+
+[Greene (1974)](https://scholarship.haverford.edu/mathematics_facpubs/172/) relates Young row sums to disjoint increasing subsequences. [Houdré and Litherland, Theorem 3.1](https://arxiv.org/pdf/1110.4570v4) formulate the path optimization for words. [Houdré and Xu, Theorem 3.1](https://arxiv.org/pdf/0901.4138v2) identify a Brownian shape limit for fixed letter probabilities, including ties. These shape results describe the distribution of the ground energies preserved by symmetry. They leave open the energy cost of fitting the whole spectrum into low-lying states.
+
+The [closing-gap proof](../science/closing_population_gaps.md) bounds that cost using two tableau counts with the same small row gaps. Its suffix estimates also allow the letter probabilities to depend on the copy number, including gaps much larger than the inverse square root of the copy count but still tending to zero. At an exact qutrit tie the leading coefficient agrees with the [feedback comparison](../science/tied_qutrit_feedback.md), whose sharper residual term remains specific to that source.
 
 ### Further proof ingredients
 
@@ -49,7 +55,7 @@ The following projects study different operational resources. Commit links fix t
 
 | Repository and model | Commit pin | Relation to the present result |
 |---|---|---|
-| [Quantum-Work-Activation: science/model.md](https://github.com/GoGoKo699/Quantum-Work-Activation/blob/1d17a9f23cc729719ed171454ac6978528984e86/science/model.md) | [1d17a9f23c](https://github.com/GoGoKo699/Quantum-Work-Activation/commit/1d17a9f23cc729719ed171454ac6978528984e86) | Known near-Gibbs qutrit fuel and arbitrary copy-block unitaries; block sizes for activation or a fraction of asymptotic work as the distance from Gibbs shrinks. Here the state is fixed, copy number grows, and the permutation commutant restricts every allowed unitary. |
+| [Quantum-Work-Activation: science/model.md](https://github.com/GoGoKo699/Quantum-Work-Activation/blob/1d17a9f23cc729719ed171454ac6978528984e86/science/model.md) | [1d17a9f23c](https://github.com/GoGoKo699/Quantum-Work-Activation/commit/1d17a9f23cc729719ed171454ac6978528984e86) | Known near-Gibbs qutrit fuel and arbitrary copy-block unitaries; block sizes for activation or a fraction of asymptotic work as the distance from Gibbs shrinks. Here the permutation commutant restricts every unitary. The population crossover approaches a nonuniform tied distribution. |
 | [Collective-Work-Thresholds: science/model.md](https://github.com/GoGoKo699/Collective-Work-Thresholds/blob/79689300d19dc8cda1d8ddd3f02fd755ef1d0ee8/science/model.md) | [79689300d1](https://github.com/GoGoKo699/Collective-Work-Thresholds/commit/79689300d19dc8cda1d8ddd3f02fd755ef1d0ee8) | Near-Gibbs activation and useful-work thresholds for unrestricted copy-block unitaries with a fixed commensurate local spectrum. The present asymptotic restriction is the control symmetry, rather than the available copy-block size. |
 | [Universal-Quantum-Work: science/model_theorem.md](https://github.com/GoGoKo699/Universal-Quantum-Work/blob/3fb8e9dca2eaec4c1ab449323820c2f97251c15b/science/model_theorem.md) | [3fb8e9dca2](https://github.com/GoGoKo699/Universal-Quantum-Work/commit/3fb8e9dca2eaec4c1ab449323820c2f97251c15b) | A source-independent thermal processor for unknown iid states, with Gibbs ancillas, an explicit battery, and discarding; its rate is relative-entropy free energy. This project concerns a known finite-dimensional source and closed cyclic system unitaries with exact permutation symmetry. |
 
@@ -67,7 +73,7 @@ This channel is permutation covariant. On a permutation-invariant input with a p
 
 ### Auxiliary systems
 
-If an auxiliary system carries the trivial representation of particle permutations, a joint unitary obeying $`[V,P_\pi\otimes I_A]=0`$ preserves the system's Schur label. Its system-energy decrease is then bounded by the initial energy above the corresponding sector floor. The uniform $`O(1)`$ bound survives such auxiliaries even if they absorb entropy.
+If an auxiliary system carries the trivial representation of particle permutations, a joint unitary obeying $`[V,P_\pi\otimes I_A]=0`$ preserves the system's Schur label. Its system-energy decrease is then bounded by the initial energy above the corresponding sector floor. For a fixed strictly ordered source the uniform $`O(1)`$ bound survives such auxiliaries even if they absorb entropy.
 
 The exact ergotropy constant need not survive. A sufficiently large initially pure memory can receive the within-sector state while leaving the system in its sector ground state, changing the allowed spectrum transformation. The exact limiting constant is therefore stated for closed system unitaries. Catalysts, correlated return conditions, measurement records, and explicit work storage require their own operational assumptions.
 
@@ -75,13 +81,13 @@ An auxiliary carrying a nontrivial permutation representation can exchange repre
 
 ### Fixed parameters and fixed control classes
 
-The theorem assumes fixed full rank, fixed strictly separated populations, a fixed finite local dimension, and a fixed nondegenerate energy spectrum. Equal or shrinking population gaps define a different asymptotic regime. A source prepared entirely in the fully symmetric subspace is also a different input resource.
+The oscillator and control-tolerance theorems assume fixed full rank, fixed strictly separated populations, a fixed finite local dimension, and a fixed nondegenerate energy spectrum. The [closing-gap law](../science/closing_population_gaps.md) addresses equal or shrinking gaps under exact control symmetry. A source prepared entirely in the fully symmetric subspace is also a different input resource.
 
 Cyclic work means the mean decrease of system energy. Abstract access to every commuting unitary does not specify implementation time, interaction order, bandwidth, circuit complexity, or work-storage fluctuations. The [tolerance law](../science/approximate_permutation_symmetry.md) quantifies the distance of the final joint control from the symmetric group. The duration needed to realize that unitary with weak inhomogeneous controls depends on the dynamics of the control device.
 
 Garcez, Damas, de Almeida and de Moraes Neto study [symmetry-breaking local channels in a Dicke Otto engine, §VI.6](https://arxiv.org/abs/2609.30132). Their Eq. (90) quantifies instantaneous leakage under local dissipative jumps from a particular symmetric spin sector. The present leakage bound concerns a closed unitary on full-rank iid fuel across many sectors and controls the optimal mean work over a norm ball. Boeyens, Yadin and Nimmrichter supply sectorwise ergotropy optimization for a bath-prepared steady state in the exactly symmetric class. The control-tolerance law retains fixed iid fuel and permits coherent transitions between sectors.
 
-For a fixed partition into $`b`$ addressing classes, the product symmetry preserves a tuple of Schur labels and gives $`W\le bC`$. A sublinear number of permanently distinct classes cannot yield extensive work. Repartitioning during a protocol or changing which particles are addressed changes the control algebra. The [control-class result](../science/consequences.md) is a scaling statement, not a sharp work formula for every partition.
+For a fixed strictly ordered source and a fixed partition into $`b`$ addressing classes, the product symmetry preserves a tuple of Schur labels and gives $`W\le bC`$. A sublinear number of permanently distinct classes cannot yield extensive work. Repartitioning during a protocol or changing which particles are addressed changes the control algebra. The [control-class result](../science/consequences.md) is a scaling statement, not a sharp work formula for every partition.
 
 ## Classical comparison and attribution
 

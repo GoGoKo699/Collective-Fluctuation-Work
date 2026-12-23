@@ -78,13 +78,21 @@ In W7, average operator conjugation over the copy permutations to project a join
 
 Use the [qutrit calculation](../science/qutrit_example.md#symmetry-tolerance-in-the-same-qutrit-model) to trace the difference between finite collective work and the energy density unlocked by a small departure from symmetry. For the optional W3 interpretation, distinguish a unitary channel by its action on one system of a purification. The possible overlaps are the convex hull of the relative unitary eigenvalues. A spectral arc then converts the operator-norm budget into a half-diamond budget.
 
+## Keeping exact symmetry while the source changes
+
+Use W7 to identify what cannot move. In each sector the lowest energy is $`\lambda\cdot E`$. The initial mean energy above these floors bounds all extraction. W4 then asks how many low-energy eigenvectors are available for rearranging the full spectrum.
+
+For a concrete count, take shape $`(8,8,1)`$ on three letters. Its first gap is zero. Shortening the second gap to two and removing the bottom column gives $`(2,2,0)`$, with six tableaux. Restoring the omitted natural entries embeds all six into the original shape with unchanged excitation. The [two counting bounds](../science/closing_population_gaps.md#two-counts-in-the-same-sector) explain why the same small first gap also constrains the input count.
+
+When only the two lower probabilities approach each other, compare letter counts on the best suffix of an iid word. At a tie, the typical gain of the walk maximum grows like $`\sqrt n`$. A population gap gives the walk negative drift and limits the gain. The [crossover proof](../science/closing_population_gaps.md#the-isolated-pair-crossover) uses random-word results beyond W4 and W7. The [verification script](../verification/check_closing_gaps.py) lets you compare row insertion with the path calculation directly.
+
 ## One bit and a tied population
 
 Use W4, §4.3.1–2, to see how the Schur–Horn argument changes when the spectrum is padded with zeros and assigned to two output ladders for the two conditional unitaries. Use W7, §7.1.2, to see how one classical outcome selects a direct sum of controls on the representation factors. The reset term is the entropy of the unconditional outcome distribution. The [tied-qutrit proof](../science/tied_qutrit_feedback.md) connects these tools to the Young-diagram gap and low-energy rank counting. The [sister proof](https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/main/science/permutation_symmetric_qutrits.md) derives the common sorting bias and computes the finite-size optima for both sources.
 
 ## What the full route explains
 
-The result concerns a fixed strictly passive, full-rank source and a nondegenerate Hamiltonian as the number of copies grows. Total work stays uniformly bounded and converges to the fluctuation ergotropy; the limit is positive precisely off the Gibbs family. The [consequences](../science/consequences.md) distinguish this finite activation premium from single-copy work, and show why a sublinear number of fixed control classes cannot unlock extensive passive-state work.
+The oscillator result concerns a fixed strictly passive, full-rank source and a nondegenerate Hamiltonian as the number of copies grows. Total work stays uniformly bounded and converges to the fluctuation ergotropy; the limit is positive precisely off the Gibbs family. The [consequences](../science/consequences.md) distinguish this finite activation premium from single-copy work, and show why a sublinear number of fixed control classes cannot unlock extensive passive-state work.
 
 The [30 milestones](milestones.md) connect those claims to the certified example, the [restricted reversible classical comparison](../science/classical_comparison.md), and the new work available within a prescribed distance of the collective controls. The same closed ensemble and abstract control access apply throughout. Efficient implementation, finite power and changing partitions require their own resources.
 

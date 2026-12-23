@@ -4,6 +4,8 @@ A passive source stores energy that a single cyclic unitary cannot extract. For 
 
 The restriction conserves the Schur-sector label. For a fixed strictly ordered spectrum, within a typical sector, the source lies only a finite energy above its lowest state. Its remaining spectrum approaches a fixed collection of geometric oscillator modes. The central theorem identifies the full optimized work of those fluctuations, including the optimization and the unbounded-energy tails.
 
+When two or more populations approach a tie within a nonuniform full-rank limit, the mean energy above the sector floors grows. The [closing-gap theorem](closing_population_gaps.md) proves that closed collective control can now recover a fraction tending to one of this energy. Read it after the finite tableau spectrum. It uses random words and low-energy counts directly.
+
 ## Proof route
 
 | Question | Authoritative account |
@@ -16,6 +18,7 @@ The restriction conserves the Schur-sector label. For a fixed strictly ordered s
 | How much extra work can a small control asymmetry unlock? | [Approximate permutation symmetry](approximate_permutation_symmetry.md) |
 | What can symmetry-compatible reversible classical operations extract? | [Classical comparison](classical_comparison.md) |
 | What does the theorem predict for an explicit three-level source? | [Qutrit example and certified calculations](qutrit_example.md) |
+| How fast does work grow as populations approach each other? | [Closing population gaps](closing_population_gaps.md) and the [isolated pair crossover](closing_population_gaps.md#the-isolated-pair-crossover) |
 | What changes when the two smaller populations coincide and the purifier sends one bit? | [Tied-qutrit residual work](tied_qutrit_feedback.md) and [exact feedback optimization](https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/main/science/permutation_symmetric_qutrits.md) |
 
 ## Attribution and verification
@@ -24,4 +27,4 @@ The [primary source locators](theorem_source_locators.md) identify the Schur, ta
 
 The [verification route](../verification/README.md) reconstructs the finite-size values and the limiting-work enclosure with exact arithmetic, supplemented by independent low-dimensional tensor-space projector identities. Numerical agreement supports the example; the preceding analytical pages establish the arbitrary fixed dimension and source result.
 
-Both work laws retain the fixed strict spectrum and closed cyclic criterion of the [model](model_and_main_theorem.md). The oscillator limit is a mathematical spectral representation, with no added physical bath or work source.
+The oscillator limit and the control-tolerance law retain the fixed strict spectrum of the [model](model_and_main_theorem.md). The closing-gap theorem varies the source while retaining exact symmetry. The oscillator limit is a mathematical spectral representation, with no added physical bath or work source.
