@@ -173,26 +173,26 @@ Dependencies name earlier milestones needed for the understanding target, rather
 ### M21 — Young shapes at separated and closing populations
 
 - **Central question:** Which shape gaps grow linearly with the copy count, and what changes when populations meet?
-- **Understanding target:** Explain how separated populations make a sector deep. For a closing gap, express the initial excitation through row surpluses and relate the isolated-pair gain to the best suffix of the random word.
+- **Understanding target:** Explain how separated populations make a sector deep. For a closing gap, express the initial excitation through row surpluses and relate the isolated-pair gain to the best suffix of the random word. When all gaps shrink, identify the rescaling of the Young shape under uniform word counting and explain why the lower interlacing rows still matter.
 - **Dependencies and story role:** M04, M09 and M16. Return from an individual sector to the physical ensemble distribution. In the tied qutrit extension, distinguish the remaining order-$`n`$ gap from the order-$`\sqrt n`$ gap.
 - **Conceptual connection:** For separated populations, concentration makes finite occupations available. At a tie, the walk maximum captures the leading scale that normalized row lengths miss.
-- **Source pointers:** W7 for permutation algebra; supplementary Keyl–Werner Eqs. (10) and (17) in the [source locators](../science/theorem_source_locators.md#schur-probabilities-and-concentration); project [Schur concentration](../science/fluctuation_limit.md#concentration-of-the-schur-distribution) and [tied-source Schur law](../science/tied_qutrit_feedback.md#averaging-over-the-schur-law). See [row surpluses](../science/closing_population_gaps.md#counting-the-initial-excitation) and [isolated pairs](../science/closing_population_gaps.md#the-isolated-pair-crossover).
+- **Source pointers:** W7 for permutation algebra; supplementary Keyl–Werner Eqs. (10) and (17) in the [source locators](../science/theorem_source_locators.md#schur-probabilities-and-concentration); project [Schur concentration](../science/fluctuation_limit.md#concentration-of-the-schur-distribution) and [tied-source Schur law](../science/tied_qutrit_feedback.md#averaging-over-the-schur-law). See [row surpluses](../science/closing_population_gaps.md#counting-the-initial-excitation) and [isolated pairs](../science/closing_population_gaps.md#the-isolated-pair-crossover). Compare the [uniform word limit](../science/theorem_source_locators.md#the-uniform-word-limit).
 
 ### M22 — From sector bounds to total work
 
 - **Central question:** When does the energy above the sector floors give the leading work?
-- **Understanding target:** For fixed separated populations, average the deep-sector limit with its uniform bound. For a nonuniform full-rank limit containing ties, compare the populated and low-energy tableau counts after clipping gaps and bound the energy left in rare inputs.
+- **Understanding target:** For fixed separated populations, average the deep-sector limit with its uniform bound. For a nonuniform full-rank limit containing ties, compare the populated and low-energy tableau counts after clipping gaps and bound the energy left in rare inputs. For a tilt from uniformity, use the [five-qutrit example](anchor_bridge.md#when-all-the-gaps-shrink) to explain the difference between conditional and unconditional sorting.
 - **Dependencies and story role:** M13, M17 and M20–M21. Combine the proof's local parts into the global limit.
 - **Conceptual connection:** The work density vanishes in both regimes. Explain why equal rows constrain both counts and why a uniform source defeats an inference from the sector floor alone. For the tied qutrit, distinguish the leading work from the incremental value of one bit.
-- **Source pointers:** W1–2 for expectations; [averaging the optimized work](../science/fluctuation_limit.md#averaging-the-optimized-work); [main theorem](../science/model_and_main_theorem.md#theorem-finite-collective-activation-work) and [tied-qutrit sorting](../science/tied_qutrit_feedback.md#residual-energy-in-a-typical-tied-sector). See the [clipping argument](../science/closing_population_gaps.md#fitting-the-populated-spectrum-near-the-floor) and [worked count](anchor_bridge.md#keeping-exact-symmetry-while-the-source-changes).
+- **Source pointers:** W1–2 for expectations; [averaging the optimized work](../science/fluctuation_limit.md#averaging-the-optimized-work); [main theorem](../science/model_and_main_theorem.md#theorem-finite-collective-activation-work) and [tied-qutrit sorting](../science/tied_qutrit_feedback.md#residual-energy-in-a-typical-tied-sector). See the [clipping argument](../science/closing_population_gaps.md#fitting-the-populated-spectrum-near-the-floor) and [worked count](anchor_bridge.md#keeping-exact-symmetry-while-the-source-changes). Compare [conditional quantiles and tail bounds](../science/near_uniform.md#why-conditional-sorting-survives-the-limit).
 
 ### M23 — Positive work precisely off the Gibbs family
 
 - **Central question:** What physical mismatch makes the limiting work positive?
-- **Understanding target:** Explain why common-temperature geometric modes are passive, and how unequal adjacent-mode inverse temperatures admit a finite population-energy inversion.
+- **Understanding target:** Explain why common-temperature geometric modes are passive, and how unequal adjacent-mode inverse temperatures admit a finite population-energy inversion. Along a strictly ordered direction approaching uniformity, relate the same mismatch to the strict arithmetic–geometric mean inequality and the optimal source tilt.
 - **Dependencies and story role:** M04, M10, M16 and M22. Identify when the finite residue is a usable work resource.
-- **Conceptual connection:** A finite inversion witness connects non-Gibbs source populations to attainable asymptotic work.
-- **Source pointers:** W4, §4.3.2 as ordering background; project [Gibbs equivalence and rational inversion witness](../science/consequences.md#zero-fluctuation-work-exactly-for-gibbs-populations).
+- **Conceptual connection:** A finite inversion witness connects non-Gibbs populations to attainable asymptotic work. The two simplex counts determine the residual energy when all occupation scales grow together.
+- **Source pointers:** W4, §4.3.2 as ordering background; project [Gibbs equivalence and rational inversion witness](../science/consequences.md#zero-fluctuation-work-exactly-for-gibbs-populations), [two simplex counts](../science/near_uniform.md#sorting-two-families-of-simplices) and [optimal tilt](../science/near_uniform.md#choosing-the-tilt).
 
 ### M24 — A complete two-copy qutrit operation
 

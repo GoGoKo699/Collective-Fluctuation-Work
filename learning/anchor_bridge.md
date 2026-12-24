@@ -86,6 +86,16 @@ For a concrete count, take shape $`(8,8,1)`$ on three letters. Its first gap is 
 
 When only the two lower probabilities approach each other, compare letter counts on the best suffix of an iid word. At a tie, the typical gain of the walk maximum grows like $`\sqrt n`$. A population gap gives the walk negative drift and limits the gain. The [crossover proof](../science/closing_population_gaps.md#the-isolated-pair-crossover) uses random-word results beyond W4 and W7. The [verification script](../verification/check_closing_gaps.py) lets you compare row insertion with the path calculation directly.
 
+## When all the gaps shrink
+
+Start with five qutrits at energies $`(0,1,2)`$ and populations $`(32,16,1)/49`$. W4, Theorem 4.33, tells us how a unitary can change the diagonal of a density matrix. The smallest final energy pairs decreasing populations with increasing energies. W7, Theorem 7.11, identifies the operators compatible with copy permutations. Applying W4 separately on the representation factors gives the restricted minimum.
+
+The [exchange calculation](../verification/README.md#approach-to-uniformity) resolves the 243-dimensional space of product words into five sectors of dimensions 21, 96, 75, 36 and 15, counting multiplicities. Sorting within them recovers $`25\,769\,984/49^5`$ energy units. Global sorting recovers an additional $`524\,288/49^5`$ because it can assign a population to a target in another sector.
+
+For larger copy counts, write the probabilities as $`p_i\propto e^{h a_i}`$ with $`a=(2,1,-3)`$. The example has $`h=\log 2`$. At zero tilt every eigenvector has equal weight. First count all eigenvectors equally, record their sector, then weight each by the exponential tilt. Count fluctuations in a uniform random word are of order $`\sqrt n`$, so the reweighting is substantial when $`h\sqrt n`$ is of order one. The [sector integral](../science/near_uniform.md#the-sector-integral) pairs opposite quantiles conditional on the sector. Dropping the condition yields the unrestricted answer.
+
+For larger tilts tending to zero, revisit the geometric modes in M10 and M16. A typical occupation now has order $`1/h`$. Counting states below a given tilt cost and below a given energy gives [two simplex volumes](../science/near_uniform.md#sorting-two-families-of-simplices). Their ratio determines the energy left after sorting. The random-word shape limit and the passage to conditional quantiles go beyond W4 and W7. The [source locators](../science/theorem_source_locators.md#the-uniform-word-limit) separate the inherited limit from the work calculation.
+
 ## One bit and a tied population
 
 Use W4, §4.3.1–2, to see how the Schur–Horn argument changes when the spectrum is padded with zeros and assigned to two output ladders for the two conditional unitaries. Use W7, §7.1.2, to see how one classical outcome selects a direct sum of controls on the representation factors. The reset term is the entropy of the unconditional outcome distribution. The [tied-qutrit proof](../science/tied_qutrit_feedback.md) connects these tools to the Young-diagram gap and low-energy rank counting. The [sister proof](https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/main/science/permutation_symmetric_qutrits.md) derives the common sorting bias and computes the finite-size optima for both sources.

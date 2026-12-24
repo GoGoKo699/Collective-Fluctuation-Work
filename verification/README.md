@@ -1,6 +1,6 @@
 # Exact numerical verification of collective fluctuation work
 
-The main command also runs the [checks for the symmetry-tolerance law](#checks-for-the-symmetry-tolerance-law) and [closing population gaps](#closing-population-gaps).
+The main command also runs the [checks for the symmetry-tolerance law](#checks-for-the-symmetry-tolerance-law), [closing population gaps](#closing-population-gaps), and [approach to uniformity](#approach-to-uniformity).
 
 This directory verifies the qutrit example
 
@@ -277,6 +277,16 @@ Run the [dedicated check](check_approximate_permutation_symmetry.py) from the re
 - The direct three-qutrit calculation constructs all copy permutations and a Hermitian swap. For five radii it checks the norm distance to the symmetric reference, the twirled energy decomposition and the positive defect bound. It also checks the expected work as a function of the squared sine of the swap angle.
 - The exact finite-copy check retains both population and energy in each sector's passive rearrangement. It selects source states whose sector floors are at least $`0.97n`$ and targets with energies at most $`0.92n`$. It forms disjoint pairs inside these groups and uses the swaps that yield positive work. The cutoffs define a feasible finite example. At $`a=1/2`$, the partial swap gains exactly $`15/64`$ of the full swap's gain, added to the original collective optimum. For $`n=20,40,60`$, these exact gains before multiplying by $`15/64`$ are approximately $`0.002676218`$, $`0.141403400`$ and $`0.403631698`$. The unrestricted ceilings are independently available from exact product-type sorting.
 - A floating-point one-variable entropy match gives the qutrit's Gibbs inverse temperature $`0.329924173113`$ and work-density coefficient $`0.121139103193`$. The finite examples check attainability and the mechanism. The [uniform asymptotic law](../science/approximate_permutation_symmetry.md) follows from the proof rather than extrapolation of those gains.
+
+## Approach to uniformity
+
+Run [check_near_uniform.py](check_near_uniform.py) directly with `python3 verification/check_near_uniform.py` or use the main command. It uses Python integer and rational arithmetic.
+
+The first calculation acts on five qutrits. The sum of all ten copy exchanges is central in the permutation algebra and scalar in each Schur sector. The code checks its annihilating polynomial on one representative of every orbit of words. Permutations commute with the sum, so these checks cover the full basis. The polynomial has five distinct roots, and every associated spectral projector has positive rank. Exactly five partitions of five have at most three rows, so each eigenspace identifies one sector. The diagonal of each projector is constant on a word orbit. Multiplying one diagonal entry by the orbit size gives the rank at that weight. Sorting the resulting lists, with permutation multiplicities repeated, gives the optimum because the same sorting can act on every multiplicity copy.
+
+A second calculation enumerates interlacing rows, counts multiplicities by the hook formula and cancels a constant density before taking the energy difference. Both calculations agree exactly for a uniform source, a Gibbs source, a tied source and four strictly ordered tilts. At probabilities (32, 16, 1)/49 and energies (0, 1, 2), symmetric work is 25,769,984/282,475,249 and unrestricted work is 26,294,272/282,475,249.
+
+The final calculation checks 781 paired ranks using the two triples of weights (1, 5, 4) and (1, 2, 1). It checks both simplex bounds at every rank including ties, and the pointwise bound on the sorted target energy. The [analytical proof](../science/near_uniform.md) supplies the limit and its tail control.
 
 ## Figure caption
 

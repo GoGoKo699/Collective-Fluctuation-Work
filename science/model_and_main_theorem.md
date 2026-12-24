@@ -111,4 +111,6 @@ The result optimizes over an abstract unitary class. The [approximate-symmetry w
 
 The [closing-gap theorem](closing_population_gaps.md) treats a separate regime with varying populations or exact ties, retaining a nonuniform full-rank limit. It uses the same finite sector spectra and estimates the energy remaining after sorting directly.
 
+For a fully uniform limiting spectrum, the [near-uniform theorem](near_uniform.md) instead varies a scalar tilt in a fixed direction and evaluates the final energy by sorting within each conserved shape. It distinguishes this source change from a change of control symmetry.
+
 The [consequences](consequences.md) give the exact arbitrary-state identity, the bound for a fixed partition into control classes, and a concrete qutrit extraction operation.

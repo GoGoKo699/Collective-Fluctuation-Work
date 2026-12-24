@@ -6,6 +6,8 @@ The restriction conserves the Schur-sector label. For a fixed strictly ordered s
 
 When two or more populations approach a tie within a nonuniform full-rank limit, the mean energy above the sector floors grows. The [closing-gap theorem](closing_population_gaps.md) proves that closed collective control can now recover a fraction tending to one of this energy. Read it after the finite tableau spectrum. It uses random words and low-energy counts directly.
 
+When all the populations approach equality together, the sector floor alone no longer predicts work. The [near-uniform law](near_uniform.md) sorts the limiting energy and population distributions inside each sector. It gives the tilt at which a supplied family of sources yields the most work and the strict loss relative to unrestricted sorting.
+
 ## Proof route
 
 | Question | Authoritative account |
@@ -19,6 +21,7 @@ When two or more populations approach a tie within a nonuniform full-rank limit,
 | What can symmetry-compatible reversible classical operations extract? | [Classical comparison](classical_comparison.md) |
 | What does the theorem predict for an explicit three-level source? | [Qutrit example and certified calculations](qutrit_example.md) |
 | How fast does work grow as populations approach each other? | [Closing population gaps](closing_population_gaps.md) and the [isolated pair crossover](closing_population_gaps.md#the-isolated-pair-crossover) |
+| Which tilt from uniformity maximizes symmetric work along a fixed strictly ordered nonthermal direction? | [Three work regimes](near_uniform.md#work-at-the-three-scales), [conditional sorting](near_uniform.md#the-sector-integral) and [optimal tilt](near_uniform.md#choosing-the-tilt) |
 | What changes when the two smaller populations coincide and the purifier sends one bit? | [Tied-qutrit residual work](tied_qutrit_feedback.md) and [exact feedback optimization](https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/main/science/permutation_symmetric_qutrits.md) |
 
 ## Attribution and verification

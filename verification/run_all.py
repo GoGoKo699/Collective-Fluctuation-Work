@@ -121,6 +121,8 @@ def main() -> None:
                    cwd=ROOT, check=True)
     subprocess.run([sys.executable, str(VERIFICATION / "check_closing_gaps.py")],
                    cwd=ROOT, check=True)
+    subprocess.run([sys.executable, str(VERIFICATION / "check_near_uniform.py")],
+                   cwd=ROOT, check=True)
     check_local_markdown_links()
     print(f"Verification passed in {time.perf_counter() - started:.2f} seconds.", flush=True)
 

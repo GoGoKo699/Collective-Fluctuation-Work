@@ -24,7 +24,7 @@ A_n&=np\cdot E-\mathbb E[\lambda\cdot E]=\Theta(L),\\
 
 One can take $`\epsilon=(R-R_0)/(8R)`$, where $`R=\binom d2`$ and $`R_0`$ counts pairs in a common cluster. Constants may depend on the fixed energies, dimension and limiting spectrum. No rate of convergence to that spectrum or ratio of closing gaps is prescribed. The difference on the second line is the optimal mean **final** excitation. The power in this upper bound need not be sharp. Since $`L\to\infty`$, the work is asymptotic to $`A_n`$.
 
-For example, if the smallest gap scales as $`n^{-1/3}`$, the work has order $`n^{1/3}`$. A gap of order $`n^{-1/2}`$ or smaller gives order $`\sqrt n`$. An [isolated pair](#the-isolated-pair-crossover) has an explicit crossover coefficient. For a fixed uniform source, the state is proportional to the identity and the work vanishes identically. Its initial excitation still has order $`\sqrt n`$, as the first part of the proof below shows. This explains the nonuniformity requirement in the second part.
+For example, if the smallest gap scales as $`n^{-1/3}`$, the work has order $`n^{1/3}`$. A gap of order $`n^{-1/2}`$ or smaller gives order $`\sqrt n`$. An [isolated pair](#the-isolated-pair-crossover) has an explicit crossover coefficient. For a fixed uniform source, the state is proportional to the identity and the work vanishes identically. Its initial excitation still has order $`\sqrt n`$, as the first part of the proof below shows. This explains the nonuniformity requirement in the second part. For the crossover along a fixed direction approaching the uniform source, see [when every population approaches equality](near_uniform.md).
 
 ## Counting the initial excitation
 

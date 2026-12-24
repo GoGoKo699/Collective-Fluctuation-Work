@@ -16,4 +16,6 @@ The shared map records understanding targets and dependencies. It does not presc
 
 For a concrete entry before the proof, read the [two-copy qutrit operation](../science/qutrit_example.md#two-copies-already-allow-extraction): one symmetry-preserving swap extracts work even though one copy is passive. At M21–M22, compare that fixed source with the [closing-gap argument](../science/closing_population_gaps.md). Explain how the lowest sector energy can determine the leading work even though a unitary preserves the entire spectrum.
 
+Next, follow [M21–M23](milestones.md#m21--young-shapes-at-separated-and-closing-populations) through the [approach to uniformity](anchor_bridge.md#when-all-the-gaps-shrink). Compare two sortings of the same five-qutrit spectrum, then explain how the conserved sector label leaves a strict fraction of the work inaccessible. The [optimal tilt](../science/near_uniform.md#choosing-the-tilt) concerns the supplied populations. M30 changes the allowed controls at a fixed source.
+
 [Repository overview](../README.md) · [Source bridge](anchor_bridge.md) · [Milestone map](milestones.md)
