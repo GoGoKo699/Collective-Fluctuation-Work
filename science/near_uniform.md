@@ -18,7 +18,7 @@ Let $`h=h_n>0`$ tend to zero, write $`t_n=h_n\sqrt n`$ and $`R=\binom{d}{2}`$, a
 
 ```math
 \begin{aligned}
-D&=\frac{a\cdot E+\|a\|_2\|E\|_2}{d},\\
+D&=\frac{a\cdot E+\Vert a\Vert_{2}\Vert E\Vert_{2}}{d},\\
 b_{ij}&=\frac{E_j-E_i}{a_i-a_j}\quad (i\lt j),\\
 K&=\sum_{i\lt j}b_{ij}-R\left(\prod_{i\lt j}b_{ij}\right)^{1/R}.
 \end{aligned}
@@ -72,7 +72,7 @@ This pairs the largest populations with the lowest energies within each sector. 
 
 ```math
 \begin{aligned}
-g_t(z)&=e^{-t^2\|a\|_2^2/(2d)}
+g_t(z)&=e^{-t^2\Vert a\Vert_{2}^2/(2d)}
           \frac{e^{tz}-1}{t}\quad(t\gt0),\\
 g_0(z)&=z,\\
 C(t)&=\mathbb E\!\left[g_t(A)B-g_t(A')B'\right].
@@ -107,7 +107,7 @@ f_n(z)&=\frac{e^{t_n z}-1}{t_n}.
 \end{aligned}
 ```
 
-For $`t_n\to t\lt\infty`$, centering $`a`$ gives $`Z_n\to\exp(t^2\|a\|_2^2/(2d))`$.
+For $`t_n\to t\lt\infty`$, centering $`a`$ gives $`Z_n\to\exp(t^2\Vert a\Vert_{2}^2/(2d))`$.
 
 The top row has the shape law of a uniform random word. The traceless Gaussian unitary ensemble limit is [Johansson’s Theorem 1.6, Eq. (1.24)](theorem_source_locators.md#the-uniform-word-limit). To see the normalization, the exact probability at $`\lambda`$ is
 
@@ -117,7 +117,7 @@ The top row has the shape law of a uniform random word. The traceless Gaussian u
 {\prod_i(\lambda_i+d-i)!\,\prod_{i\lt j}(j-i)}.
 ```
 
-The multinomial factor gives $`\exp(-d\|L_n\|_2^2/2)`$ by Stirling expansion on compact sets. After removing the multinomial probability, the remaining factor tends to a constant times the squared Vandermonde. Here the two powers of each row difference contribute one factor of $`n`$, canceled by the factorial shifts in the denominator. Almost surely the limiting top row is simple, meaning that its entries are distinct.
+The multinomial factor gives $`\exp(-d\Vert L_n\Vert_{2}^2/2)`$ by Stirling expansion on compact sets. After removing the multinomial probability, the remaining factor tends to a constant times the squared Vandermonde. Here the two powers of each row difference contribute one factor of $`n`$, canceled by the factorial shifts in the denominator. Almost surely the limiting top row is simple, meaning that its entries are distinct.
 
 For any deterministic sequence of these top rows converging to a simple $`L`$, the scaled lower rows of the tableaux are uniform lattice points of mesh $`1/\sqrt n`$ in the interlacing polytope. Indeed, the boxes with labels at most $`k`$ give the row of length $`k`$ in the array, and subtracting $`n/d`$ from every entry preserves interlacing. The successive row sum differences give exactly $`X_n`$. On a common bounded box the defining inequalities converge, and their limiting boundary has volume zero. Strict interlacing gives positive volume. Riemann sums therefore converge to the uniform real-array law, including when the mesh is translated by the centering.
 
@@ -140,11 +140,11 @@ This bound is uniform in $`n`$ by the sub-Gaussian tails. This proves uniform in
 
 ### Why a strict fraction is recovered
 
-The unconditional pair $`(A,B)`$ has the Gaussian limit of the multinomial projections, with variances $`\|a\|_2^2/d,\|E\|_2^2/d`$ and covariance $`a\cdot E/d`$. Unrestricted sorting uses unconditional quantiles, so the output energy coordinate is $`-\|E\|_2 A/\|a\|_2`$. Differentiating the joint Gaussian moment generating function gives
+The unconditional pair $`(A,B)`$ has the Gaussian limit of the multinomial projections, with variances $`\Vert a\Vert_{2}^2/d,\Vert E\Vert_{2}^2/d`$ and covariance $`a\cdot E/d`$. Unrestricted sorting uses unconditional quantiles, so the output energy coordinate is $`-\Vert E\Vert_{2} A/\Vert a\Vert_{2}`$. Differentiating the joint Gaussian moment generating function gives
 
 ```math
 \mathbb E[g_t(A)B]=\frac{a\cdot E}{d},\qquad
-\mathbb E[g_t(A)A]=\frac{\|a\|_2^2}{d}.
+\mathbb E[g_t(A)A]=\frac{\Vert a\Vert_{2}^2}{d}.
 ```
 
 Subtracting the sorted energy gives $`D`$ for every finite $`t`$, including zero.
@@ -153,10 +153,10 @@ For two continuous marginals, minimizing the expectation of $`g_t(A)B`$ requires
 
 For a simple top row $`l`$, the support of $`X`$ is the image of the interlacing polytope under row sum differences. It is convex and contains all permutations of $`l`$ by deleting one chosen entry at each step. Hence it has full dimension in the trace-zero hyperplane. The conditional linear marginals have no atoms because a nonconstant linear coordinate on a polytope of positive volume has level sets of volume zero. As $`a`$ and $`E`$ are linearly independent, the unpaired coordinates have two-dimensional support, which contains a strictly improving exchange. This proves $`C(t)>0`$.
 
-If conditional sorting attained the unrestricted value, uniqueness of the opposite-quantile law would force $`B'=-\|E\|_2 A'/\|a\|_2`$ almost surely, including conditionally on almost every top row. The maximum of $`A`$ is $`a\cdot l`$ and the minimum of $`B`$ is $`E\cdot l`$. In fact $`s_k\le\sum_{i\le k}l_i`$ by interlacing, all bounds are attained together, and summation by parts gives these extrema. Conditional equality would require
+If conditional sorting attained the unrestricted value, uniqueness of the opposite-quantile law would force $`B'=-\Vert E\Vert_{2} A'/\Vert a\Vert_{2}`$ almost surely, including conditionally on almost every top row. The maximum of $`A`$ is $`a\cdot l`$ and the minimum of $`B`$ is $`E\cdot l`$. In fact $`s_k\le\sum_{i\le k}l_i`$ by interlacing, all bounds are attained together, and summation by parts gives these extrema. Conditional equality would require
 
 ```math
-\left(E+\frac{\|E\|_2}{\|a\|_2}a\right)\cdot l=0
+\left(E+\frac{\Vert E\Vert_{2}}{\Vert a\Vert_{2}}a\right)\cdot l=0
 ```
 
 for almost every ordered, trace-zero $`l`$. Its density is positive in the open chamber. Both vectors are centered, so this forces the excluded Gibbs direction. Therefore $`C(t)\lt D`$.
@@ -238,7 +238,7 @@ has determinant one and therefore preserves volume. The output density is propor
 
 The equal-entropy Gibbs state minimizes energy at fixed entropy. This gives the finite-copy upper bound from [Alicki and Fannes, Eq. (16)](https://arxiv.org/pdf/1211.1209). Their asymptotic theorem treats a fixed source, so a separate lower bound is needed when the tilt varies with $`n`$.
 
-In nats the source entropy is $`\log d-h^2\|a\|_2^2/(2d)+O(h^3)`$. The Gibbs expansion is the same with $`h a`$ replaced by $`-\beta E`$. Matching them gives $`\beta=h\|a\|_2/\|E\|_2+O(h^2)`$. The energy difference per copy is $`hD+O(h^2)`$. For a lower bound, take independent blocks of $`k=\lfloor1/h\rfloor`$ copies, leaving fewer than $`k`$ unused. Then $`k\to\infty`$, $`k/n\to0`$, and $`h\sqrt k\to0`$. The first row of the work table gives unrestricted work $`kh(D+o(1))`$ per block. Summing proves the matching lower bound. Partitioning the copies here uses unrestricted controls.
+In nats the source entropy is $`\log d-h^2\Vert a\Vert_{2}^2/(2d)+O(h^3)`$. The Gibbs expansion is the same with $`h a`$ replaced by $`-\beta E`$. Matching them gives $`\beta=h\Vert a\Vert_{2}/\Vert E\Vert_{2}+O(h^2)`$. The energy difference per copy is $`hD+O(h^2)`$. For a lower bound, take independent blocks of $`k=\lfloor1/h\rfloor`$ copies, leaving fewer than $`k`$ unused. Then $`k\to\infty`$, $`k/n\to0`$, and $`h\sqrt k\to0`$. The first row of the work table gives unrestricted work $`kh(D+o(1))`$ per block. Summing proves the matching lower bound. Partitioning the copies here uses unrestricted controls.
 
 ### Matching the two coefficients
 

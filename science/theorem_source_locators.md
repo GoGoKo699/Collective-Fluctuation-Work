@@ -42,7 +42,7 @@ Theorem 1, p. 3, orders thermal mode populations against frequencies in the Gaus
 
 ## The uniform word limit
 
-[Kurt Johansson, *Discrete orthogonal polynomial ensembles and the Plancherel measure*, Theorem 1.6, Eq. (1.24)](https://arxiv.org/pdf/math/9906120v3) gives the fixed-length uniform-word shape limit. His scaled coordinates divide row deviations by $`\sqrt{2n/d}`$. The [sector integral](near_uniform.md#the-sector-integral) uses $`\sqrt n`$, yielding the Gaussian exponent $`-d\|L\|_2^2/2`$ on the trace-zero hyperplane. Equation (1.25) instead randomizes the word length. [Greg Kuperberg, Theorem 1](https://arxiv.org/pdf/math/9909104v3) gives the traceless matrix formulation.
+[Kurt Johansson, *Discrete orthogonal polynomial ensembles and the Plancherel measure*, Theorem 1.6, Eq. (1.24)](https://arxiv.org/pdf/math/9906120v3) gives the fixed-length uniform-word shape limit. His scaled coordinates divide row deviations by $`\sqrt{2n/d}`$. The [sector integral](near_uniform.md#the-sector-integral) uses $`\sqrt n`$, yielding the Gaussian exponent $`-d\Vert L\Vert_{2}^2/2`$ on the trace-zero hyperplane. Equation (1.25) instead randomizes the word length. [Greg Kuperberg, Theorem 1](https://arxiv.org/pdf/math/9909104v3) gives the traceless matrix formulation.
 
 The conditional law of the lower rows, the convergence of the sorted energy and the strict comparison with unrestricted work are proved [in the near-uniform account](near_uniform.md#why-conditional-sorting-survives-the-limit). [Alicki and Fannes, Eq. (16)](https://arxiv.org/pdf/1211.1209v2) supply the unrestricted upper bound at every finite copy count.
 
