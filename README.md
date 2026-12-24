@@ -4,6 +4,8 @@
 
 When two populations approach equality while the limiting spectrum stays full rank and nonuniform, the answer changes. Total work grows like the inverse of the smallest population gap until it reaches the square-root scale in the number of copies. The [closing-gap law](science/closing_population_gaps.md) shows that a closed collective unitary recovers asymptotically all the mean energy above the conserved sector floors.
 
+For populations approaching equality along a fixed strictly ordered nonthermal direction, the [near-uniform law](science/near_uniform.md) identifies the most productive tilt from uniformity. The optimal tilt decreases as the inverse square root of the copy count, and exact symmetry leaves a strictly positive fraction of the unrestricted work inaccessible there.
+
 The control set includes arbitrary entangling unitaries that commute with every permutation. The result therefore concerns the symmetry of control access, even when arbitrary interaction strength, duration and order are allowed within that symmetry.
 
 | Controls on a fixed strictly passive, full-rank non-Gibbs source | Asymptotic total work |
@@ -77,13 +79,26 @@ At an exact tie read $`1/0=\infty`$. The symmetry fixes a Young shape $`\lambda`
 
 When just one pair approaches a common population $`c`$, let $`\omega`$ be its energy separation. At an exact tie, the leading work is $`2\omega\sqrt{cn/\pi}`$. For $`\sqrt n\,\delta\to\infty`$ with $`\delta\to0`$, it is $`\omega c/\delta`$. The [crossover formula](science/closing_population_gaps.md#the-isolated-pair-crossover) connects these regimes.
 
+## How close to uniformity is best?
+
+Take $`p_i(h)\propto e^{h a_i}`$ with fixed strictly decreasing $`a_i`$ whose pairwise differences are not all proportional to the energy gaps. The completely uniform source gives zero work. Along this family, as $`h=h_n\gt0`$ tends to zero, the [near-uniform work law](science/near_uniform.md) gives
+
+```math
+W_n^{\mathrm{sym}}=\Theta\!\left(\min\{nh,1/h\}\right),
+\qquad W_n^{\mathrm{all}}=\Theta(nh).
+```
+
+For $`h=t/\sqrt n`$ with fixed $`t\gt0`$, both work values grow as $`\sqrt n`$. Their ratio tends to a number strictly between zero and one. The difference arises because symmetric control can [sort populations only within each conserved sector](science/near_uniform.md#the-sector-integral). For larger tilts with $`h\sqrt n\to\infty`$, the fraction recovered tends to zero.
+
+The [best tilt](science/near_uniform.md#choosing-the-tilt) over any fixed bounded interval starting at zero has order $`n^{-1/2}`$. This optimizes work from a supplied source and excludes preparation costs.
+
 ## Tied qutrits and one bit of feedback
 
 For $`H=\mathrm{diag}(0,1,2)`$ and $`p=(0.60,0.20,0.20)`$, the [tied-qutrit extension](science/tied_qutrit_feedback.md) gives zero-message work of order $`\sqrt n`$. One global bit from the purifier adds $`0.552179594775\ldots\,n^{1/6}+o(n^{1/6})`$ in work after isolated reset at fixed temperature. The bit selects between two permutation-commuting unitaries. [Quantum-Feedback-Work](https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/main/science/permutation_symmetric_qutrits.md) gives the exact finite-copy protocol and the bounded comparison for $`p=(0.60,0.26,0.14)`$.
 
 ## Approximate permutation symmetry
 
-Allow the joint unitary to lie within operator-norm distance $`a`$ of some permutation-invariant unitary. The [sharp tolerance law](science/approximate_permutation_symmetry.md) gives the optimum
+Return to a fixed strictly ordered full-rank source. Allow the joint unitary to lie within operator-norm distance $`a`$ of some permutation-invariant unitary. The [sharp tolerance law](science/approximate_permutation_symmetry.md) gives the optimum
 
 ```math
 W_n(a)=W_n^{\mathrm{sym}}+n f(a)(\Delta e+o(1)),
@@ -105,7 +120,7 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/run_all.py
 ```
 
-The [verification account](verification/README.md) explains the exact finite-size computations, directed numerical interval, independent low-dimensional projector checks, and their limits. The [closing-gap checks](verification/README.md#closing-population-gaps) compare random words, tableau counts and the isolated-pair coefficient. The general work laws follow from the analytical proofs.
+The [verification account](verification/README.md) explains the exact finite-size computations, directed numerical interval, independent low-dimensional projector checks, and their limits. The [closing-gap checks](verification/README.md#closing-population-gaps) compare random words, tableau counts and the isolated-pair coefficient. An [independent five-qutrit check](verification/README.md#approach-to-uniformity) compares exchange projectors and exact interlacing counts. The general work laws follow from the analytical proofs.
 
 ## Operational scope
 

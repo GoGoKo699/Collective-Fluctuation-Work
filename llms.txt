@@ -4,6 +4,8 @@ This repository determines the maximum closed cyclic work from iid passive quant
 
 With exact control symmetry, populations may instead approach a nonuniform full-rank vector containing ties. For delta the smallest adjacent gap, work has order min(sqrt(n),1/delta), with 1/0 infinite. It is asymptotic to the mean energy above the conserved Schur-sector floors. This statement covers clusters and unequal rates of approach. The explicit scalar crossover uses an isolated pair. The uniform source yields zero work. Keep this zero-message regime separate from the tied-qutrit feedback correction.
 
+For p_i proportional to exp(h a_i), with strictly decreasing fixed a and a non-Gibbs direction, h>0 tending to zero, symmetric work scales as min(nh,1/h). Unrestricted work scales as nh. At h=t/sqrt(n) for fixed t>0 the limiting work ratio lies strictly between zero and one. The optimal tilt over a fixed bounded interval starting at zero is of order 1/sqrt(n). Count eigenvectors uniformly before applying the exponential tilt. Sort opposite quantiles conditionally on the Young shape. The separated regime requires strict ordering, while the critical and smaller tilt laws allow nonconstant directions with ties.
+
 The approximate-symmetry extension measures operator-norm distance a to the symmetric unitary group. At arbitrary tolerance the work is W_n^sym + n f(a)(Delta e + o(1)), uniformly in a, where f(a)=a^2(1-a^2/4) up to sqrt(2) and one thereafter. Delta e is the energy difference per copy to the equal-entropy Gibbs state. At a=c/sqrt(n), limiting work is W_infty+c^2 Delta e. The proof also relates the distance to half-diamond distance of the unitary channels. See science/approximate_permutation_symmetry.md.
 
 ## Scientific routes
@@ -17,6 +19,7 @@ The approximate-symmetry extension measures operator-norm distance a to the symm
 - Restricted reversible classical benchmark: science/classical_comparison.md.
 - Explicit qutrit calculation and extraction operations: science/qutrit_example.md.
 - Closing population gaps, compression near the sector floors, and isolated-pair crossover in science/closing_population_gaps.md. Finite tests in verification/check_closing_gaps.py.
+- Near-uniform tilts, the sector integral, strictly partial recovery and the two simplex counts in science/near_uniform.md. Exact exchange and rank tests in verification/check_near_uniform.py.
 - Closest results and inherited ingredients: references/RELATED_WORK.md and references/references.bib.
 - Tied passive qutrit at H=diag(0,1,2), zero-message work and the n^(1/6) incremental gain from one reset-paid bit: science/tied_qutrit_feedback.md. See the Quantum-Feedback-Work sister page linked there for the exact finite optimization.
 - Exact theorem-source locations: science/theorem_source_locators.md.

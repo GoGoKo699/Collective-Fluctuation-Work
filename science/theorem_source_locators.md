@@ -40,6 +40,12 @@ Theorem 1, p. 3, orders thermal mode populations against frequencies in the Gaus
 
 [Houdré and Xu, arXiv:0901.4138v2](https://arxiv.org/pdf/0901.4138v2), Theorem 3.1 and Remark 3.2(ii), supply the fixed-probability shape comparison used for the tied qutrit. For varying probabilities the proof uses the invariance principle directly on bounded steps. The [numerical crossover check](../verification/README.md#closing-population-gaps) uses the mean-maximum consequence of [Spitzer's identity](https://doi.org/10.1090/S0002-9947-1956-0079851-X) on successively finer Gaussian walks.
 
+## The uniform word limit
+
+[Kurt Johansson, *Discrete orthogonal polynomial ensembles and the Plancherel measure*, Theorem 1.6, Eq. (1.24)](https://arxiv.org/pdf/math/9906120v3) gives the fixed-length uniform-word shape limit. His scaled coordinates divide row deviations by $`\sqrt{2n/d}`$. The [sector integral](near_uniform.md#the-sector-integral) uses $`\sqrt n`$, yielding the Gaussian exponent $`-d\|L\|_2^2/2`$ on the trace-zero hyperplane. Equation (1.25) instead randomizes the word length. [Greg Kuperberg, Theorem 1](https://arxiv.org/pdf/math/9909104v3) gives the traceless matrix formulation.
+
+The conditional law of the lower rows, the convergence of the sorted energy and the strict comparison with unrestricted work are proved [in the near-uniform account](near_uniform.md#why-conditional-sorting-survives-the-limit). [Alicki and Fannes, Eq. (16)](https://arxiv.org/pdf/1211.1209v2) supply the unrestricted upper bound at every finite copy count.
+
 ## Attribution boundary
 
 Schur–Weyl duality, tableau spectra, root-mode limits, geometric tail control, passive spectral sorting, and oscillator mode sorting are inherited ingredients. The [closing-gap theorem](closing_population_gaps.md) uses the classical Weyl dimension formula with injections that preserve tableau excitation to bound the cost of sorting near the sector floors. The fixed-source theorem concerns the complete cyclic-unitary work optimization under a fixed global permutation commutant: a uniform bound, an exact finite fluctuation-work limit, its Gibbs criterion, and the resulting consequences for fixed control classes. The supplied proofs of passive rearrangement and finite-cutoff certification make the energetic limit self-contained; they are not claims that spectral rearrangement itself is new.
