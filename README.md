@@ -12,6 +12,8 @@ The control set includes arbitrary entangling unitaries that commute with every 
 |---|---|
 | Independent single-copy unitaries | Zero |
 | All permutation-invariant unitaries | A positive finite limit |
+| A growing number of fixed classes with independent permutations | Proportional to the class count |
+| A logarithmic number of changing binary partitions | At most order (log n)² |
 | Unrestricted joint unitaries | Proportional to the number of copies |
 
 The unrestricted activation benchmark is [established prior work](references/RELATED_WORK.md#unrestricted-work-activation). The collective work law and its dependence on deviations from symmetry are the results developed here.
@@ -43,7 +45,7 @@ W_n^{\mathrm{sym}}(\rho,H)
 =n\mathcal W(\rho,H)+W_n^{\mathrm{sym}}(\rho_{\mathrm{pass}},H).
 ```
 
-For a fixed partition into $`b`$ control classes, all global unitaries respecting the independent within-class permutations obey $`W_{n,b}\le bC(\rho,H)`$. This remains true when the controls entangle different classes. Consequently, a sublinear number of static control classes cannot unlock extensive work from passive fuel. See [control consequences](science/consequences.md).
+For a fixed partition into $`b`$ control classes, all global unitaries respecting the independent within-class permutations obey $`W_{n,b}\le bC(\rho,H)`$. This remains true when the controls entangle different classes. Consequently, a sublinear number of static control classes cannot unlock extensive work from passive fuel. The [work formula](science/control_classes.md) determines the optimum to bounded total error for arbitrary class sizes.
 
 ## A fully specified qutrit example
 
@@ -66,6 +68,14 @@ An explicit swap of two fluctuation modes extracts $`33/14`$ in the limit. Equiv
 ![Exact finite-size work and work density for three control classes. The permutation-invariant quantum work approaches a certified finite limit while unrestricted work grows with the ensemble.](assets/collective_work_finite_size.svg)
 
 Markers are exact finite-size optimizations; connecting lines guide the eye. The horizontal line is the independently certified oscillator-work limit. The [qutrit account](science/qutrit_example.md) gives the construction, exact arithmetic and energy-tail error bound.
+
+## When can pairs yield all the work?
+
+Give the controller a fixed partition into pairs. Allow any joint unitary that commutes with the swap of each individual pair. The [first unequal moment](science/control_classes.md#the-first-unequal-moment) decides whether this restriction costs a positive work density. Compare the fuel with the Gibbs state of equal entropy. For pairs, the full unrestricted density survives exactly when their purities agree. For triples, the third moments must also agree.
+
+In a [four-level example](science/control_classes.md#a-four-level-fuel), interacting pairs yield the full 0.07744843 per site in the limit. Interacting triples yield 0.07735624. The [sorting proof](science/class_sorting.md) counts how many low-energy states are available without changing any of the conserved group labels.
+
+If the controller can instead [change a binary partition](science/changing_classes.md) before each operation, $`\lceil\log_2 n\rceil`$ layers can give every site a distinct sequence of labels. Yet positive work density needs at least order $`n/\log n`$ such layers. A linear number suffices. The logarithmic gap remains open.
 
 ## What changes when population gaps close?
 
@@ -120,11 +130,11 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/run_all.py
 ```
 
-The [verification account](verification/README.md) explains the exact finite-size computations, directed numerical interval, independent low-dimensional projector checks, and their limits. The [closing-gap checks](verification/README.md#closing-population-gaps) compare random words, tableau counts and the isolated-pair coefficient. An [independent five-qutrit check](verification/README.md#approach-to-uniformity) compares exchange projectors and exact interlacing counts. The general work laws follow from the analytical proofs.
+The [verification account](verification/README.md) explains the exact finite-size computations, directed numerical interval, independent low-dimensional projector checks, and their limits. The [closing-gap checks](verification/README.md#closing-population-gaps) compare random words, tableau counts and the isolated-pair coefficient. An [independent five-qutrit check](verification/README.md#approach-to-uniformity) compares exchange projectors and exact interlacing counts. The [control-class checks](verification/README.md#groups-of-copies) compare the predicted rates with an independent sector calculation and test a sequence of overlapping operations. The general work laws follow from the analytical proofs.
 
 ## Operational scope
 
-Work means the mean energy decrease in a closed cyclic unitary process on one fixed ensemble. The symmetry constraint and its tolerance bound each applied unitary. Baths, discarded ancillary entropy sinks, reset measurement records, and changing the control partition alter the task. The finite oscillator limit and the tolerance law assume fixed strict population gaps. The closing-gap law retains exact symmetry and uses no messages. The tied-qutrit feedback extension states its own reset assumptions. Translating a physical control error or a gate budget into a bound on the whole unitary requires an implementation-specific estimate.
+Work means the mean energy decrease in a closed cyclic unitary process on one fixed ensemble. The exact and approximate symmetry results concern the whole applied unitary. The changing-partition bound instead constrains each layer separately. Baths, discarded ancillary entropy sinks and reset measurement records alter the task. The finite oscillator limit and the tolerance law assume fixed strict population gaps. The closing-gap law retains exact symmetry and uses no messages. The tied-qutrit feedback extension states its own reset assumptions. Translating a physical control error or a gate budget into a bound on the whole unitary requires an implementation-specific estimate.
 
 ## Purpose and contact
 

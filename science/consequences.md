@@ -118,7 +118,7 @@ b\ge\frac{w}{C(p,E)}\,n.
 
 For a non-Gibbs source, linear growth of the number of classes is also sufficient in order: choosing $`b=n`$ removes the restriction and permits extensive activation. One can see this without an asymptotic work formula. Use the same adjacent transitions and integers $`m,\ell`$ as above. Among $`m+\ell`$ copies, compare the product configuration with $`m`$ copies in the upper level of transition $`a`$ and $`\ell`$ copies in the lower level of transition $`b`$ to the configuration with those choices reversed. The first configuration has both higher energy and higher probability. Their transposition extracts a fixed positive amount of work; repeating this operation on disjoint groups gives work proportional to $`n`$.
 
-This establishes a necessary linear count and an achievable linear count; it does not assign the same work density to all partitions with that count. Repartitioning the ensemble during a protocol, selecting new batches, or relabeling copies changes the stipulated control resource.
+The [work formula for arbitrary partitions](control_classes.md) sharpens this bound. For a growing number of classes, total work has order the class count for every partition of a fixed strictly passive non-Gibbs fuel. Whether the full unrestricted density survives depends on the class sizes and the moments of the populations. [Repartitioning at each layer](changing_classes.md) requires a separate bound because different layers can conserve different labels.
 
 ## A concrete qutrit extraction operation
 

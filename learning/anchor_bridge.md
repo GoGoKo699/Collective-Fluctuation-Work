@@ -100,10 +100,20 @@ For larger tilts tending to zero, revisit the geometric modes in M10 and M16. A 
 
 Use W4, §4.3.1–2, to see how the Schur–Horn argument changes when the spectrum is padded with zeros and assigned to two output ladders for the two conditional unitaries. Use W7, §7.1.2, to see how one classical outcome selects a direct sum of controls on the representation factors. The reset term is the entropy of the unconditional outcome distribution. The [tied-qutrit proof](../science/tied_qutrit_feedback.md) connects these tools to the Young-diagram gap and low-energy rank counting. The [sister proof](https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/main/science/permutation_symmetric_qutrits.md) derives the common sorting bias and computes the finite-size optima for both sources.
 
+## What each pair remembers
+
+In W7, §7.1.1, swap two registers. The projectors $`(I\pm P_{(12)})/2`$ distinguish symmetric and alternating vectors. In two copies of a state $`\rho`$, the mean swap is $`\mathrm{Tr}(\rho^2)`$ by summing basis indices. Hence the probability of the symmetric sector is $`(1+\mathrm{Tr}(\rho^2))/2`$. If every pair can be swapped independently, every allowed unitary preserves the full string of these outcomes, even when they are never read.
+
+Now use W4, Theorem 4.33. With two pairs, form four separate spectral lists for the four possible strings. Sort the product eigenvalues against the energies **within each list**. In the [four-level example](../science/control_classes.md#a-four-level-fuel), processing one pair yields about 0.01208 per site. Permitting a joint operation on two pairs raises that to 0.04995. Joining more pairs approaches 0.07745. Pooling all strings would give the controller extra freedom.
+
+Why does the rate reach the unrestricted value? Fuel and equal-entropy Gibbs state put the same probabilities on the conserved strings. They consequently have the same remaining entropy on average. The [counting proof](../science/class_sorting.md) shows how much of that entropy fits below a given energy, even for unequal groups. With triples a three-cycle also tests $`\mathrm{Tr}(\rho^3)`$, and the example loses work because the third moments differ.
+
+If a second layer can choose different partners, the old swap outcomes may cease to be conserved. Return to W7, Theorem 7.11. The linear span permits coefficients with phase. Bounding their magnitudes before applying the [energy moment argument](../science/changing_classes.md#work-from-the-complete-operation) limits the work even when no exchange survives the whole sequence. The count of layers and the final operator-norm tolerance describe different physical restrictions.
+
 ## What the full route explains
 
 The oscillator result concerns a fixed strictly passive, full-rank source and a nondegenerate Hamiltonian as the number of copies grows. Total work stays uniformly bounded and converges to the fluctuation ergotropy; the limit is positive precisely off the Gibbs family. The [consequences](../science/consequences.md) distinguish this finite activation premium from single-copy work, and show why a sublinear number of fixed control classes cannot unlock extensive passive-state work.
 
-The [30 milestones](milestones.md) connect those claims to the certified example, the [restricted reversible classical comparison](../science/classical_comparison.md), and the new work available within a prescribed distance of the collective controls. The same closed ensemble and abstract control access apply throughout. Efficient implementation, finite power and changing partitions require their own resources.
+The [30 milestones](milestones.md) connect those claims to the certified example, the [restricted reversible classical comparison](../science/classical_comparison.md), and the new work available within a prescribed distance of the collective controls. The same closed ensemble and abstract control access apply throughout. The changing-partition theorem counts layers of collective control. Efficient implementation and finite power require additional assumptions.
 
 [Learning overview](README.md) · [Milestone map](milestones.md) · [Science overview](../science/README.md)

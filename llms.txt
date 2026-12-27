@@ -16,6 +16,8 @@ The approximate-symmetry extension measures operator-norm distance a to the symm
 - Infinite passive rearrangement and certified energy cutoffs: science/passive_rearrangement.md.
 - Many-copy convergence and its proof dependencies: science/fluctuation_limit.md.
 - Positivity, arbitrary-state activation premium and fixed control-class bound: science/consequences.md.
+- Grouped copies with arbitrary entanglement between classes and independent permutation symmetry inside each class. See science/control_classes.md for the work formula, full-density criterion and four-level example, then science/class_sorting.md for the uniform bounded error. For pairs compare purity with the equal-entropy Gibbs vector. For triples also compare the third moment.
+- Repartitioning every layer. See science/changing_classes.md for the exponential moment bound under predetermined partitions. With two classes per layer, positive work density requires order n/log n layers or more, and order n suffices. Test both models with verification/check_control_classes.py. Use learning/anchor_bridge.md and milestones M28 and M30 for the distinction.
 - Restricted reversible classical benchmark: science/classical_comparison.md.
 - Explicit qutrit calculation and extraction operations: science/qutrit_example.md.
 - Closing population gaps, compression near the sector floors, and isolated-pair crossover in science/closing_population_gaps.md. Finite tests in verification/check_closing_gaps.py.
