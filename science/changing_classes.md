@@ -39,7 +39,7 @@ Averaging $`R_\lambda(g) A R_\nu(g)^\dagger`$ gives an intertwiner. By Schur's l
 
 ```math
 V=\int_G f(g)R(g)\,dg,\qquad
-\|f\|_1^2\le\|f\|_2^2=\sum_\lambda d_\lambda^2.
+\left\|f\right\|_1^2\le\left\|f\right\|_2^2=\sum_\lambda d_\lambda^2.
 ```
 
 The last sum is the dimension of the permutation commutant. In each class invariant matrices are constant on orbits of tensor products of matrix units. An orbit records the counts of the $`d^2`$ types among $`m`$ sites. Counting weak compositions gives the binomial factor in $`J`$, and dimensions multiply across classes.
