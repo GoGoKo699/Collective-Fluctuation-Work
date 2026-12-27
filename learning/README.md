@@ -18,4 +18,6 @@ For a concrete entry before the proof, read the [two-copy qutrit operation](../s
 
 Next, follow [M21–M23](milestones.md#m21--young-shapes-at-separated-and-closing-populations) through the [approach to uniformity](anchor_bridge.md#when-all-the-gaps-shrink). Compare two sortings of the same five-qutrit spectrum, then explain how the conserved sector label leaves a strict fraction of the work inaccessible. The [optimal tilt](../science/near_uniform.md#choosing-the-tilt) concerns the supplied populations. M30 changes the allowed controls at a fixed source.
 
+At [M28](milestones.md#m28--control-classes-and-extensive-work), compare the pair and triple rows of the [four-level example](../science/control_classes.md#a-four-level-fuel). Use the [exchange test](anchor_bridge.md#what-each-pair-remembers) to see why equal entropy alone leaves a possible work deficit. At M30, compare changing the grouping between operations with relaxing the symmetry of the final unitary.
+
 [Repository overview](../README.md) · [Source bridge](anchor_bridge.md) · [Milestone map](milestones.md)

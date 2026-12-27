@@ -46,6 +46,12 @@ Theorem 1, p. 3, orders thermal mode populations against frequencies in the Gaus
 
 The conditional law of the lower rows, the convergence of the sorted energy and the strict comparison with unrestricted work are proved [in the near-uniform account](near_uniform.md#why-conditional-sorting-survives-the-limit). [Alicki and Fannes, Eq. (16)](https://arxiv.org/pdf/1211.1209v2) supply the unrestricted upper bound at every finite copy count.
 
+## Groups of copies
+
+- [Raič, arXiv:1802.06475v4](https://arxiv.org/pdf/1802.06475v4), Theorem 1.1, Eq. (1.2). In dimension one, center the independent summands and divide each by the total standard deviation. For each interval the error against standard Gaussian mass is at most 58 times the sum of the normalized absolute third moments. The [sorting proof](class_sorting.md#two-counts-within-the-same-tuple) supplies the uniform conditional variance and moment bounds for unequal class sizes.
+- [Jozsa and Mitchison, arXiv:1404.7694v1](https://arxiv.org/pdf/1404.7694v1), Eqs. (13) and (15). The half-axis entropy integral and its positive partial derivatives explain why matching all lower elementary symmetric functions and entropy determines the last coefficient. The [moment criterion](control_classes.md#the-largest-possible-class-with-full-recovery) uses this identity and constructs spectra reaching the threshold.
+- [Watrous, Chapter 7](https://jhwatrous.github.io/TQI.7.pdf), Theorem 7.11, Eq. (7.69), gives the span by tensor powers of local unitaries. The [changing-class argument](changing_classes.md#from-one-layer-to-a-sum-of-rotations) derives the coefficient bound from Schur orthogonality and counts the invariant matrix-unit orbits.
+
 ## Attribution boundary
 
 Schur–Weyl duality, tableau spectra, root-mode limits, geometric tail control, passive spectral sorting, and oscillator mode sorting are inherited ingredients. The [closing-gap theorem](closing_population_gaps.md) uses the classical Weyl dimension formula with injections that preserve tableau excitation to bound the cost of sorting near the sector floors. The fixed-source theorem concerns the complete cyclic-unitary work optimization under a fixed global permutation commutant: a uniform bound, an exact finite fluctuation-work limit, its Gibbs criterion, and the resulting consequences for fixed control classes. The supplied proofs of passive rearrangement and finite-cutoff certification make the energetic limit self-contained; they are not claims that spectral rearrangement itself is new.

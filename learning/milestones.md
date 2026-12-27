@@ -229,10 +229,10 @@ Dependencies name earlier milestones needed for the understanding target, rather
 ### M28 — Control classes and extensive work
 
 - **Central question:** For a fixed strictly ordered source, how much addressability is needed for extensive work?
-- **Understanding target:** Explain the bound proportional to the number of fixed control classes, including controls entangling classes, and the necessary linear class count for extensive passive-state work.
+- **Understanding target:** Use a swap to derive the purity test for pairs. Explain why a common temperature enters the conditional sorting bound, how the two rank counts limit its total error, and how the first unequal moment determines full recovery.
 - **Dependencies and story role:** M09, M17 and M22. Translate sector protection into a statement about control resources.
-- **Conceptual connection:** Preserving a tuple of Young labels keeps the excitation budget additive even when the available block unitary is entangling.
-- **Source pointers:** W7, §7.1.2 as algebraic foundation; project [fixed control-class bound and scope](../science/consequences.md#a-fixed-partition-into-control-classes).
+- **Conceptual connection:** A linear number of classes gives extensive work. The moments determine whether the remaining deficit is also extensive.
+- **Source pointers:** W4 §4.3.2 and W7 §7.1.1–2. See the [swap test](anchor_bridge.md#what-each-pair-remembers), [class-count bound](../science/consequences.md#a-fixed-partition-into-control-classes), [moment criterion](../science/control_classes.md) and [rank comparison](../science/class_sorting.md#two-counts-within-the-same-tuple).
 
 ### M29 — The precisely restricted classical comparison
 
@@ -245,9 +245,9 @@ Dependencies name earlier milestones needed for the understanding target, rather
 ### M30 — The crossover from approximate symmetry
 
 - **Central question:** How much extra work becomes available when the joint unitary can depart slightly from exact permutation symmetry?
-- **Understanding target:** Derive the quadratic control-tolerance bound from twirling, identify the Gibbs energy through low-energy rank counting, and show how a partial swap matches it. Connect the inverse-square-root distance scale to the original finite collective limit.
+- **Understanding target:** Derive the quadratic control-tolerance bound from twirling, identify the Gibbs energy through low-energy rank counting, and show how a partial swap matches it. Connect the inverse-square-root distance scale to the original finite collective limit. Compare it with the layer bound for changing partitions, where no common sector label need survive.
 - **Dependencies and story role:** M08, M13–M15, M17, M22, M24, M26 and M28. Reuse the sector floor and the work benchmarks to extend the exact-symmetry law.
 - **Conceptual connection:** A small amplitude can move a quadratic fraction of probability through an extensive energy difference. The tolerance applies to the whole applied unitary, while the cost of implementing it depends on the control architecture.
-- **Source pointers:** W3, W4 §4.3 and W7 §7.1.2. See the [tolerance proof](../science/approximate_permutation_symmetry.md), the [source bridge](anchor_bridge.md#bridge-4-how-small-control-asymmetry-changes-the-optimum), and the [qutrit check](../science/qutrit_example.md#symmetry-tolerance-in-the-same-qutrit-model).
+- **Source pointers:** W3, W4 §4.3 and W7 §7.1.2. See the [tolerance proof](../science/approximate_permutation_symmetry.md), the [source bridge](anchor_bridge.md#bridge-4-how-small-control-asymmetry-changes-the-optimum), the [qutrit check](../science/qutrit_example.md#symmetry-tolerance-in-the-same-qutrit-model) and the [changing-partition argument](../science/changing_classes.md).
 
 [Learning overview](README.md) · [Source bridge](anchor_bridge.md) · [Science overview](../science/README.md)

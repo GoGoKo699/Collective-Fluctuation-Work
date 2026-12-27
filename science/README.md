@@ -17,6 +17,8 @@ When all the populations approach equality together, the sector floor alone no l
 | Why does sorting an infinite spectrum define attainable work, and how is its error bounded? | [Passive rearrangement](passive_rearrangement.md) |
 | How do the sector bound and typical-sector limit give the many-copy theorem? | [Fluctuation-work limit](fluctuation_limit.md) |
 | When is the limit positive, and what do fixed control classes change? | [Control consequences](consequences.md) |
+| When do pairs or larger groups give the full work density? | [The first unequal moment](control_classes.md) and [bounded total error](class_sorting.md) |
+| Can a short sequence of different binary partitions release extensive work? | [Changing the groups](changing_classes.md) |
 | How much extra work can a small control asymmetry unlock? | [Approximate permutation symmetry](approximate_permutation_symmetry.md) |
 | What can symmetry-compatible reversible classical operations extract? | [Classical comparison](classical_comparison.md) |
 | What does the theorem predict for an explicit three-level source? | [Qutrit example and certified calculations](qutrit_example.md) |

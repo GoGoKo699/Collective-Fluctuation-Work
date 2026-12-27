@@ -113,4 +113,4 @@ The [closing-gap theorem](closing_population_gaps.md) treats a separate regime w
 
 For a fully uniform limiting spectrum, the [near-uniform theorem](near_uniform.md) instead varies a scalar tilt in a fixed direction and evaluates the final energy by sorting within each conserved shape. It distinguishes this source change from a change of control symmetry.
 
-The [consequences](consequences.md) give the exact arbitrary-state identity, the bound for a fixed partition into control classes, and a concrete qutrit extraction operation.
+The [consequences](consequences.md) give the exact arbitrary-state identity, the bound for a fixed partition into control classes, and a concrete qutrit extraction operation. The [partition formula](control_classes.md) resolves the work for arbitrary fixed classes to bounded total error. The [changing-partition result](changing_classes.md) bounds the number of collective operations required when the symmetry varies.
